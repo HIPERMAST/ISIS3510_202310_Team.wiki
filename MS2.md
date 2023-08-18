@@ -14,7 +14,7 @@
 
 ### 3. Interviews
 * [Santiago Bobadilla - Interview Video](https://youtu.be/ldY_D3DAKso)
-*
+* [Daniel Bernal - Interview Video](https://github.com/HIPERMAST/ISIS3510_202310_Team/tree/f5a38a2887f0f65dd1ff1223ee03df995fc0a97f/Interviews/Daniel%20Bernal)
 *
 *
 *
