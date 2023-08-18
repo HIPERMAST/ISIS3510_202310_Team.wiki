@@ -7,8 +7,7 @@
 * 
 
 ### 2. Interview structure
-* 
-[Santiago Bobadilla - Interview Structure](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12374845/Interview.Structure.docx)
+* [Santiago Bobadilla - Interview Structure](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12374845/Interview.Structure.docx)
 
 
 
