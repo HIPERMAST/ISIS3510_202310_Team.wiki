@@ -2,7 +2,7 @@
 
 ### 1. List of selected problems
 *  University Gastronomic Offer (Santiago Bobadilla and Melissa Contreras)
-*  Class-Rooms as Study Rooms
+*  Class-Rooms as Study Rooms (Daniel Gómez)
 *  Events and Activities in the university
 *  Tutors
 
@@ -10,24 +10,21 @@
 * [Santiago Bobadilla - Interview Structure](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12374845/Interview.Structure.docx)
 * [Santiago Bobadilla - Data Disclaimer](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/60121052/3a79ed13-8b8a-4f49-9697-345c122db643)
 * [Melissa Contreras - Interview Structure](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12375458/Interview.Structure.docx)
+* [Daniel Gómez - Interview Structure](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12380755/Interview.docx)
 
-*
 
 ### 3. Interviews
 * [Santiago Bobadilla - Interview Video](https://youtu.be/ldY_D3DAKso)
 * [Daniel Bernal - Interview Video](https://github.com/HIPERMAST/ISIS3510_202310_Team/tree/f5a38a2887f0f65dd1ff1223ee03df995fc0a97f/Interviews/Daniel%20Bernal)
 * [Juan Pablo Martinez - Interview](https://github.com/HIPERMAST/ISIS3510_202310_Team/tree/main/Interviews/Juan%20Pablo%20Martinez)
-*
+* 
 *
 * Resume: (...)
 
 ### 4. Interview Situations
 * [Santiago Bobadilla - Interview Situations](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12374880/Interview.Situations.docx)
 * [Melissa Contreras - Interview Situations](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12376074/Interview.Situations.docx)
-
-*
-*
-*
+* [Daniel Gómez Interview Situations](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12380758/Interview.Situations.docx)
 *
 
 ### 5. Journey Maps
