@@ -13,12 +13,12 @@
 *
 
 ### 3. Interviews
+* [Santiago Bobadilla - Interview Video](https://youtu.be/ldY_D3DAKso)
 *
 *
 *
 *
-*
-*
+* Resume: (...)
 
 ### 4. Interview Situations
 * [Santiago Bobadilla - Interview Situations](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12374880/Interview.Situations.docx)
@@ -29,6 +29,7 @@
 *
 
 ### 5. Journey Maps
+![Journey Map](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/60121052/8b5a2921-eddc-469d-884e-c9df4c1b9e4e)
 
 
 ### 6. Brainstorming Process
