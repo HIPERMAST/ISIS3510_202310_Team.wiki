@@ -9,7 +9,9 @@
 ### 2. Interview structure
 * [Santiago Bobadilla - Interview Structure](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12374845/Interview.Structure.docx)
 * [Santiago Bobadilla - Data Disclaimer](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/60121052/3a79ed13-8b8a-4f49-9697-345c122db643)
-* [Melissa Contreras - Interview Structure.docx (https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12375454/Melissa.Contreras.-.Interview.Structure.docx)
+* 
+[Interview Structure.docx](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12375458/Interview.Structure.docx)
+
 *
 
 ### 3. Interviews
