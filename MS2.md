@@ -2,9 +2,9 @@
 
 ### 1. List of selected problems
 *  University Gastronomic Offer (Santiago Bobadilla and Melissa Contreras)
-* 
-* 
-* 
+*  Class-Rooms as Study Rooms
+*  Events and Activities in the university
+*  Tutors
 
 ### 2. Interview structure
 * [Santiago Bobadilla - Interview Structure](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12374845/Interview.Structure.docx)
