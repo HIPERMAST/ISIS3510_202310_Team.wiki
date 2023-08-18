@@ -1,7 +1,7 @@
 ## MS2 - Design thinking process practice
 
 ### 1. List of selected problems
-* 
+*  University Gastronomic Offer
 * 
 * 
 * 
