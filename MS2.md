@@ -3,7 +3,7 @@
 ### 1. List of selected problems
 *  University Gastronomic Offer (Santiago Bobadilla and Melissa Contreras)
 *  Class-Rooms as Study Rooms (Daniel Gómez)
-*  Events and Activities in the university
+*  Events and Activities in the university (Daniel Bernal)
 *  Tutors
 
 ### 2. Interview structure
