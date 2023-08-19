@@ -27,8 +27,6 @@
 * [Daniel Martínez - Interview Audio](https://github.com/HIPERMAST/ISIS3510_202310_Team/blob/main/Interviews/Daniel%20Martinez/Interview-DanielMartinez.mp4)
 * [Melissa Contreras - Interview Audio](https://github.com/HIPERMAST/ISIS3510_202310_Team/blob/main/Interviews/Melissa%20Contreras/Interview.mp4)
 
-* Summary File: (...)
-
 ### 4. Interview Situations
 * [Santiago Bobadilla - Interview Situations](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12374880/Interview.Situations.docx)
 * [Melissa Contreras - Interview Situations](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12376074/Interview.Situations.docx)
