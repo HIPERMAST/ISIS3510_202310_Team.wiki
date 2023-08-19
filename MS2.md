@@ -1,10 +1,10 @@
 ## MS2 - Design thinking process practice
 
 ### 1. List of selected problems
-*  University Gastronomic Offer (Santiago Bobadilla and Melissa Contreras)
-*  Class-Rooms as Study Rooms (Daniel Gómez)
-*  Events and Activities in the university (Daniel Bernal and Daniel Martínez)
-*  Tutors (Juan Pablo Martinez)
+*  University Gastronomic Offer
+*  Class-Rooms as Study Rooms
+*  Events and Activities in the university
+*  Find Tutors
 
 ### 2. Interview structure
 * Santiago Bobadilla: [Interview Structure](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12374845/Interview.Structure.docx) and [Data Disclaimer](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/60121052/3a79ed13-8b8a-4f49-9697-345c122db643)
