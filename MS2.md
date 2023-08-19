@@ -16,7 +16,8 @@
 * Daniel Gómez: [Interview Structure](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12380755/Interview.docx)
 
 ##### Events and Activities in the university
-* Daniel Bernal: [Interview Structure](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12385375/InterviewStructure.docx)
+* Daniel Bernal: [Interview Structure](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12385375/InterviewStructure.docx) and [Data Disclaimer](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12386888/FormatoConsentimientoInformado.pdf)
+
 
 ##### Find Tutors
 * Juan Pablo Martinez: [Interview Structure](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12384650/Interview.Structure.-.Juan.Pablo.docx)
@@ -62,12 +63,13 @@
 ### 6. Brainstorming Process
 1. We discussed the 4 problems and the 6 interviews to learn the insights of everyone.
 2. We discussed a rough possible solution for each of the problems, taking into account the pains of the interviewees.
-3. We use convergence/divergence methodology to generate complementary ideas.
-4. We stated some pros and cons of some of the solutions in order to narrow down the possible problems to choose from.
-5. We vote based on the class methodology.
-6. Our collective decision was to solve two problems, Gastronomic Offer and Find Tutors.
-7. We considered which solutions would be more interesting to develop in terms of complexity and usefulness.
-8. We decide that the best option is: Gastronomic Offer.
+3. We selected the best problem to approach by the team.
+4. We use the divergence methodology "yes and..." to generate different ideas for the solution of the problem.
+5. We stated some pros and cons of some of the solutions.
+6. We used the post it voting methodology, in order to select the most voted ideas.
+7. Our collective decision was to solve two problems, Gastronomic Offer and Find Tutors.
+8. We considered which solutions would be more interesting to develop in terms of complexity and usefulness.
+9. We decide that the best option is: Gastronomic Offer.
 
 ### 7. Video solution prototype
 *
