@@ -44,12 +44,14 @@
 
 
 ### 6. Brainstorming Process
-I.
-II.
-III.
-IV.
-V.
-VI.
+1. We discussed the 4 problems and the 6 interviews to learn the insights of everyone.
+2. We discussed a rough possible solution for each of the problems, taking into account the pains of the interviewees.
+3. We use convergence/divergence methodology to generate complementary ideas.
+4. We stated some pros and cons of some of the solutions in order to narrow down the possible problems to choose from.
+5. We vote based on the class methodology.
+6. Our collective decision was to solve two problems, Gastronomic Offer and Find Tutors.
+7. We considered which solutions would be more interesting to develop in terms of complexity and usefulness.
+8. We decide that the best option is: Gastronomic Offer.
 
 ### 7. Video solution prototype
 *
