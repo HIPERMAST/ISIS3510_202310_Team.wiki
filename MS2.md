@@ -15,9 +15,12 @@
 #### Class-Rooms as Study Rooms
 * Daniel Gómez: [Interview Structure](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12380755/Interview.docx)
 
+#### Events and Activities in the university
+* Daniel Bernal: [Interview Structure](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12385375/InterviewStructure.docx)
+
+#### Find Tutors
 * Juan Pablo Martinez: [Interview Structure](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12384650/Interview.Structure.-.Juan.Pablo.docx)
 
-* Daniel Bernal: [Interview Structure](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12385375/InterviewStructure.docx)
 
 
 
