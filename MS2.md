@@ -29,7 +29,8 @@
 * [Santiago Bobadilla - Interview Situations](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12374880/Interview.Situations.docx)
 * [Melissa Contreras - Interview Situations](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12376074/Interview.Situations.docx)
 * [Daniel Gómez - Interview Situations](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12380758/Interview.Situations.docx)
-*
+* [Daniel Bernal - Interview Situations](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12386776/InterviewSituations.docx)
+
 
 ### 5. Journey Maps
 ![Journey Map](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/60121052/8b5a2921-eddc-469d-884e-c9df4c1b9e4e)
