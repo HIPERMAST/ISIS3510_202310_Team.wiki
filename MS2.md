@@ -1,4 +1,4 @@
-## MS2 - Design thinking process practice
+# MS2 - Design thinking process practice
 
 ### 1. List of selected problems
 *  University Gastronomic Offer (Santiago Bobadilla and Melissa Contreras)
