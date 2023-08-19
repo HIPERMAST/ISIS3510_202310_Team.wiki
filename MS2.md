@@ -9,14 +9,13 @@
 ### 2. Interview structure
 * Santiago Bobadilla: [Interview Structure](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12374845/Interview.Structure.docx) and [Data Disclaimer](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/60121052/3a79ed13-8b8a-4f49-9697-345c122db643)
 
-* [Melissa Contreras - Interview Structure](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12375458/Interview.Structure.docx)
-* [Melissa Contreras - Data Disclaimer](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12386793/Consentimiento_Informado.pdf)
+* Melissa Contreras: [Interview Structure](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12375458/Interview.Structure.docx) and [Data Disclaimer](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12386793/Consentimiento_Informado.pdf)
 
-* [Daniel Gómez - Interview Structure](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12380755/Interview.docx)
+* Daniel Gómez:[Interview Structure](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12380755/Interview.docx)
 
-* [Juan Pablo Martinez - Interview Structure](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12384650/Interview.Structure.-.Juan.Pablo.docx)
+* Juan Pablo Martinez:[Interview Structure](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12384650/Interview.Structure.-.Juan.Pablo.docx)
 
-* [Daniel Bernal - Interview Structure](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12385375/InterviewStructure.docx)
+* Daniel Bernal:[Interview Structure](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12385375/InterviewStructure.docx)
 
 
 
