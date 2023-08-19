@@ -40,9 +40,15 @@
 * [Juan Pablo Martinez - Interview Audio](https://github.com/HIPERMAST/ISIS3510_202310_Team/tree/main/Interviews/Juan%20Pablo%20Martinez)
 
 ### 4. Interview Situations
+
+##### University Gastronomic Offer
 * [Santiago Bobadilla - Interview Situations](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12374880/Interview.Situations.docx)
 * [Melissa Contreras - Interview Situations](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12376074/Interview.Situations.docx)
+
+##### Class-Rooms as Study Rooms
 * [Daniel Gómez - Interview Situations](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12380758/Interview.Situations.docx)
+
+##### Events and Activities in the university
 * [Daniel Bernal - Interview Situations](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12386776/InterviewSituations.docx)
 
 
