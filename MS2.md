@@ -7,7 +7,7 @@
 *  Find Tutors
 
 ### 2. Interview structure
-#### University Gastronomic Offer
+##### University Gastronomic Offer
 * Santiago Bobadilla: [Interview Structure](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12374845/Interview.Structure.docx) and [Data Disclaimer](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/60121052/3a79ed13-8b8a-4f49-9697-345c122db643)
 
 * Melissa Contreras: [Interview Structure](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12375458/Interview.Structure.docx) and [Data Disclaimer](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12386793/Consentimiento_Informado.pdf)
