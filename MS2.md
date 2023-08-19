@@ -11,6 +11,7 @@
 * [Santiago Bobadilla - Data Disclaimer](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/60121052/3a79ed13-8b8a-4f49-9697-345c122db643)
 * [Melissa Contreras - Interview Structure](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12375458/Interview.Structure.docx)
 * [Daniel Gómez - Interview Structure](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12380755/Interview.docx)
+* [Juan Pablo Martinez - Interview Structure]()
 
 
 ### 3. Interviews
