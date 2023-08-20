@@ -21,7 +21,7 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 
 ##### Events and Activities in the university
 * Daniel Bernal: [Interview Structure](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12385375/InterviewStructure.docx) and [Data Disclaimer](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12386888/FormatoConsentimientoInformado.pdf)
-* Daniel Martínez: [Interview Structure.docx](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12387208/Interview.Structure.docx) and [Data Disclaimer](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12387207/Interview.Consent.docx)
+* Daniel Martínez: [Interview Structure](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12387208/Interview.Structure.docx) and [Data Disclaimer](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12387207/Interview.Consent.docx)
 
 ##### Find Tutors
 * Juan Pablo Martinez: [Interview Structure](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12384650/Interview.Structure.-.Juan.Pablo.docx) and [Data Disclaimer](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12387153/Consentimiento_Informado.docx) 
