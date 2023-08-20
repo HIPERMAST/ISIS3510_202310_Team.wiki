@@ -26,6 +26,8 @@
 
 
 ### 3. Interviews
+#### Interviews Summary
+* [Interviews Summary (4.59min)](https://github.com/HIPERMAST/ISIS3510_202310_Team/blob/main/Interviews/InterviewSummary.mp4) 
 ##### University Gastronomic Offer
 * [Santiago Bobadilla - Interview Video](https://youtu.be/ldY_D3DAKso)
 * [Melissa Contreras - Interview Audio](https://github.com/HIPERMAST/ISIS3510_202310_Team/blob/main/Interviews/Melissa%20Contreras/Interview.mp4)
