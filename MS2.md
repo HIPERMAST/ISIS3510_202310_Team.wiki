@@ -84,4 +84,4 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 ![Brainstorm](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/49533662/a69f3983-fe31-4987-aed6-a9abecaae309)
 
 ### 7. Video solution prototype
-*
+* [Video Prototype](https://youtu.be/2x8_bNEOBg8)
