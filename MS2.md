@@ -57,6 +57,8 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 
 ##### Events and Activities in the university
 * [Daniel Bernal - Interview Situations](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12386776/InterviewSituations.docx)
+* [Daniel Martínez - Interview Situations](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12387435/Interview.Situations.docx)
+
 
 ##### Find Tutors
 * [Juan Pablo Martinez - Interview Situations](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12387166/Interview.Situations.-.Juan.Pablo.docx)
