@@ -67,6 +67,9 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 #### University Gastronomic Offer
 ![Journey Map](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/60121052/8b5a2921-eddc-469d-884e-c9df4c1b9e4e)
 
+### Events and activities in the University
+![Journey Map](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/60227192/5157fb55-db84-4dee-ac83-a6578f5d358f)
+
 
 ### 6. Brainstorming Process
 1. We discussed the 4 problems and the 6 interviews to learn the insights of everyone.
