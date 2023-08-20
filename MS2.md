@@ -11,9 +11,9 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 *  Find Tutors: Many times students have difficulties in some classes, sometimes they don't understand the way of teaching of the professor, or due to other reasons the topics don't end up being clear. This is why a good idea to solve this problem could be an app in which students who already passed the class post their services as tutors of the topic or topics that they feel they know the most. There, students enrolled in the class could make appointments to clear the doubts the may have.
 
 ### 2. Interview structure
+
 ##### University Gastronomic Offer
 * Santiago Bobadilla: [Interview Structure](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12374845/Interview.Structure.docx) and [Data Disclaimer](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/60121052/3a79ed13-8b8a-4f49-9697-345c122db643)
-
 * Melissa Contreras: [Interview Structure](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12375458/Interview.Structure.docx) and [Data Disclaimer](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12386793/Consentimiento_Informado.pdf)
 
 ##### Class-Rooms as Study Rooms
@@ -22,15 +22,14 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 ##### Events and Activities in the university
 * Daniel Bernal: [Interview Structure](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12385375/InterviewStructure.docx) and [Data Disclaimer](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12386888/FormatoConsentimientoInformado.pdf)
 
-
 ##### Find Tutors
 * Juan Pablo Martinez: [Interview Structure](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12384650/Interview.Structure.-.Juan.Pablo.docx) and [Data Disclaimer](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12387153/Consentimiento_Informado.docx) 
 
-
-
 ### 3. Interviews
+
 #### Interviews Summary
 * [Interviews Summary Audio](https://github.com/HIPERMAST/ISIS3510_202310_Team/blob/main/Interviews/InterviewSummary.mp3) 
+
 ##### University Gastronomic Offer
 * [Santiago Bobadilla - Interview English Resume Video](https://youtu.be/ldY_D3DAKso)
 * [Santiago Bobadilla - Interview Spanish Full Audio](https://github.com/HIPERMAST/ISIS3510_202310_Team/blob/main/Interviews/Santiago%20Bobadilla/Interview.mp3)
