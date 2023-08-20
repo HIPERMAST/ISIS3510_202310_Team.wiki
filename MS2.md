@@ -6,15 +6,6 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 
 *  Class-Rooms as Study Rooms:Uniandes has one of the largest university campuses in Colombia, but it is also one of the ones with the most students. That's why at exam period the different libraries fill up to the maximum capacity and is difficult to find a place to study. To solve this problem and also optimize the use of the buildings in general, we propose to create an app that allows book a spot in a classroom. There is already a webapp created by the Open-Source-Uniandes community in which you can see which classrooms are available. This solution goes further, it will be designed to assured you a study spot at anytime.
 
-¿How we are going do it?First, we need the approval of the University for launch this app and test it in 5-10 classrooms. The system must be integrated with the existing plattform for classroom reservation so there is no conflict. 
-
-To book in the current iniversity plattform you need to fill out  a form, which requires approval, and sometimes a teacher have to back up your request. Honestly that's fine for events, but no for studying. 
-
-Benefits
-1. It doesn't not conflict with the current reservation system, since the student can book a classroom just fifteen minutes or less before the start of the reservation.
-2. Sharing classrooms. Many students can be in a classroom at the same time, so the use of the space is optimized. 
-3. Customized to your study style. Depending on the type of the activity and your study style, you may be able to reserve a place in a classroom that meet your requirements. For example, if you need a quiet room for study, you will be assigned in a classroom with other people who also like to study in silence.
-
 *  Events and Activities in the university: The university is not a place where people only go to study, it is also a social space where everyone can do diverse activities. However, a lot of first-semester students and people who do not know the university's social media accounts or do not read the weekly mail reports never likely go to the different events that the university has to offer some even do not get to know the schedules of events. Given this, my idea is to develop a mobile app that functions like a social media wall of events that help the students.
 
 *  Find Tutors: Many times students have difficulties in some classes, sometimes they don't understand the way of teaching of the professor, or due to other reasons the topics don't end up being clear. This is why a good idea to solve this problem could be an app in which students who already passed the class post their services as tutors of the topic or topics that they feel they know the most. There, students enrolled in the class could make appointments to clear the doubts the may have.
