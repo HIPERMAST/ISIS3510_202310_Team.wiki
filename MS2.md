@@ -69,9 +69,8 @@
 3. We analyze each of the problems and selected the best problem to approach by the team. The problem selected was University Gastronomic Offer.
 4. We use the padlet tool for the divergence process.
 5. We write in the padlet different ideas for the solution. 
-6. Each member made comments about possible additional functionality for the solutions proposed by their peers.
-7. We used the post-it voting methodology, where everyone was able to 'like' 3 favorite solutions. The one that received the most likes became our final choice.
-8. We decide that the best idea is: .
+6. We used the post-it voting methodology, where everyone was able to 'like' 3 favorite solutions. The one that received the most likes became our final choice.
+7. We decide that the best idea is the number 2: Make a mobile application that has all the restaurants near the university and the most famous restaurants that are a little further away. Restaurants will be in order of proximity. Each restaurant should have its menu, separated by sections and each product with its price. Also, a section dedicated to student reviews to find out how good this is.
 
 #### Padlet photo: 
 
