@@ -67,7 +67,7 @@
 4. We use the padlet tool for the divergence process.
 5. We write in the padlet different ideas for the solution. 
 6. Each member made comments about possible additional functionality for the solutions proposed by their peers.
-7. We used the post-it voting methodolog, where everyone was able to 'like' 3 favorite solutions. The one that received the most likes became our final choice.
+7. We used the post-it voting methodology, where everyone was able to 'like' 3 favorite solutions. The one that received the most likes became our final choice.
 8. We decide that the best idea is: .
 
 #### Padlet photo: 
