@@ -13,7 +13,7 @@
 * Melissa Contreras: [Interview Structure](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12375458/Interview.Structure.docx) and [Data Disclaimer](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12386793/Consentimiento_Informado.pdf)
 
 ##### Class-Rooms as Study Rooms
-* Daniel Gómez: [Interview Structure](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12380755/Interview.docx)
+* Daniel Gómez: [Interview Structure](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12380755/Interview.docx) and [Data Disclaimer](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12386963/FormatoConsentimiento_230819_200515.1.pdf)
 
 ##### Events and Activities in the university
 * Daniel Bernal: [Interview Structure](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12385375/InterviewStructure.docx) and [Data Disclaimer](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12386888/FormatoConsentimientoInformado.pdf)
