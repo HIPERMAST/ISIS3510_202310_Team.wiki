@@ -29,7 +29,8 @@
 #### Interviews Summary
 * [Interviews Summary Audio](https://github.com/HIPERMAST/ISIS3510_202310_Team/blob/main/Interviews/InterviewSummary.mp3) 
 ##### University Gastronomic Offer
-* [Santiago Bobadilla - Interview Video](https://youtu.be/ldY_D3DAKso)
+* [Santiago Bobadilla - Interview English Resume Video](https://youtu.be/ldY_D3DAKso)
+* [Santiago Bobadilla - Interview Spanish Full Audio](https://github.com/HIPERMAST/ISIS3510_202310_Team/blob/main/Interviews/Santiago%20Bobadilla/Interview.mp3)
 * [Melissa Contreras - Interview Audio](https://github.com/HIPERMAST/ISIS3510_202310_Team/blob/main/Interviews/Melissa%20Contreras/Interview.mp4)
 
 ##### Class-Rooms as Study Rooms
