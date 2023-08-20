@@ -55,6 +55,8 @@
 * [Daniel Bernal - Interview Situations](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12386776/InterviewSituations.docx)
 
 ##### Find Tutors
+* [Juan Pablo Martinez - Interview Situations](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12387166/Interview.Situations.-.Juan.Pablo.docx)
+
 
 ### 5. Journey Maps
 
