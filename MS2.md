@@ -64,12 +64,13 @@
 1. We discussed the 4 problems and the 6 interviews to learn the insights of everyone.
 2. We discussed a rough possible solution for each of the problems, taking into account the pains of the interviewees.
 3. We analyze each of the problems and selected the best problem to approach by the team. The problem selected was University Gastronomic Offer.
-4. We use the padlet tool to write some solutions for the problem.
-5. We stated some pros and cons of some of the solutions.
-6. We used the post it voting methodology, in order to select the most voted ideas.
-7. Our collective decision was to solve two problems, Gastronomic Offer and Find Tutors.
-8. We considered which solutions would be more interesting to develop in terms of complexity and usefulness.
-9. We decide that the best option is: Gastronomic Offer.
+4. We use the padlet tool for the divergence process.
+5. We write in the padlet different ideas for the solution. 
+6. Each member made comments about possible additional functionality for the solutions proposed by their peers.
+7. We used the post-it voting methodolog, where everyone was able to 'like' 3 favorite solutions. The one that received the most likes became our final choice.
+8. We decide that the best option is: .
+
+#### Padlet photo: 
 
 ### 7. Video solution prototype
 *
