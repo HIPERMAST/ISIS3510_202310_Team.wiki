@@ -63,8 +63,8 @@
 ### 6. Brainstorming Process
 1. We discussed the 4 problems and the 6 interviews to learn the insights of everyone.
 2. We discussed a rough possible solution for each of the problems, taking into account the pains of the interviewees.
-3. We selected the best problem to approach by the team.
-4. We use the divergence methodology "yes and..." to generate different ideas for the solution of the problem.
+3. We analyze each of the problems and selected the best problem to approach by the team. The problem selected was University Gastronomic Offer.
+4. We use the padlet tool to write some solutions for the problem.
 5. We stated some pros and cons of some of the solutions.
 6. We used the post it voting methodology, in order to select the most voted ideas.
 7. Our collective decision was to solve two problems, Gastronomic Offer and Find Tutors.
