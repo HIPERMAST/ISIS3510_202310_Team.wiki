@@ -14,7 +14,8 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 
 ##### University Gastronomic Offer
 * Santiago Bobadilla: [Interview Structure](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12374845/Interview.Structure.docx) and [Data Disclaimer](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/60121052/3a79ed13-8b8a-4f49-9697-345c122db643)
-* Melissa Contreras: [Interview Structure](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12375458/Interview.Structure.docx) and [Data Disclaimer](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12386793/Consentimiento_Informado.pdf)
+* Melissa Contreras:[Interview Structure](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12388988/Interview.Structure.docx)
+and [Data Disclaimer](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12386793/Consentimiento_Informado.pdf)
 
 ##### Class-Rooms as Study Rooms
 * Daniel Gómez: [Interview Structure](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12380755/Interview.docx) and [Data Disclaimer](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12386963/FormatoConsentimiento_230819_200515.1.pdf)
