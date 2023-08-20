@@ -63,7 +63,7 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 
 ### 5. Journey Maps
 
-##### University Gastronomic Offer
+#### University Gastronomic Offer
 ![Journey Map](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/60121052/8b5a2921-eddc-469d-884e-c9df4c1b9e4e)
 
 
