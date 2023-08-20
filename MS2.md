@@ -68,7 +68,7 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 ![Journey Map](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/60121052/8b5a2921-eddc-469d-884e-c9df4c1b9e4e)
 
 #### Events and activities in the University
-![Journey Map](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/60227192/555782eb-bacb-4200-b5f5-eaca9608cbc6)
+![Journey Map](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/60227192/799d4bc6-f8a2-4a79-8c24-719362b2bc42)
 
 
 ### 6. Brainstorming Process
