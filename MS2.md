@@ -72,7 +72,7 @@
 7. We decide that the best idea is the number 2: Make a mobile application that has all the restaurants near the university and the most famous restaurants that are a little further away. Restaurants will be in order of proximity. Each restaurant should have its menu, separated by sections and each product with its price. Also, a section dedicated to student reviews to find out how good this is.
 
 #### Padlet photo: 
-![Brainstorm](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/49533662/e89eac37-ab24-400d-ac86-3e51fc156cb3)
+![Brainstorm](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/49533662/a69f3983-fe31-4987-aed6-a9abecaae309)
 
 ### 7. Video solution prototype
 *
