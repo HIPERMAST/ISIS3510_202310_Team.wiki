@@ -1,5 +1,3 @@
-Information about the MS3
-
 1. Brainstorming Process.
 
 
