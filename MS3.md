@@ -4,7 +4,7 @@ First things first, we all agreed to dive into the University Gastronomic Offer 
 
 So, this week we got back together and started thinking about how we could tackle this issue. During our brainstorming session, we decided to try out the technique we learned in class. The idea is that one person suggests an application, and the next person discusses what could be enhanced from the previous idea, as well as coming up with a new suggestion. Here's a rundown of all the ideas we came up with:
 
-
+<img width="308" alt="image" src="https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/69613310/b72da0e1-4520-41a4-88e1-f80646f97636">
 
 
 ## 2. Problem description and the decision.
