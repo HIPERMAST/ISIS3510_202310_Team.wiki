@@ -19,7 +19,7 @@ We've deleted all the other ideas, except for two special mentions. We are setti
 ## 3. XY Empathy maps.
 
 ![M1](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/60121052/3b63c191-d7d6-4bdf-96f5-4ba2aa66dbfa)
-
+![EmpathyMap](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/49533662/df3a1a88-ef53-4ce1-8e03-2e2805a921bd)
 
 ## 4. YX Personas.
 
