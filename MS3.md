@@ -13,7 +13,7 @@ In the preceding section, we presented our brainstorming process, which can also
 
 Given this, we propose developing a mobile application that lists all the restaurants near the university, as well as the most renowned restaurants that are a bit farther away. The restaurants will be arranged by their proximity. Each restaurant will feature its menu, categorized into sections, with individual products and their respective prices. Additionally, there will be a section dedicated to student reviews to help users assess the quality.
 
-We've eliminated all the other ideas, except for two special mentions. We are setting aside the notion of allowing guests to book seats in restaurants due to complex logistics, although it does align with the selected idea. As for now, we won't be incorporating the feature that enables customers to place orders before arriving at the restaurant to avoid waiting in queues, due to time and effort constraints. 
+We've deleted all the other ideas, except for two special mentions. We are setting aside the notion of allowing guests to book seats in restaurants due to complex logistics, although it does align with the selected idea. As for now, we won't be incorporating the feature that enables customers to place orders before arriving at the restaurant to avoid waiting in queues, due to time and effort constraints. 
 
 
 ## 3. XY Empathy maps.
