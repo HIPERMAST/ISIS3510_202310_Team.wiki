@@ -23,6 +23,8 @@ We've deleted all the other ideas, except for two special mentions. We are setti
 
 ## 4. YX Personas.
 
+![Persona](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/60121052/3a042337-c33a-4d4b-9a3a-4e538cc891a2)
+
 
 
 ## 5. Solution description.
