@@ -38,3 +38,5 @@ We've deleted all the other ideas, except for two special mentions. We are setti
 ### 3. Vanessa Albán
 
 ## 5. Solution description.
+
+LA SOLUCION DEBE TENER EN CUENTA LAS DIFERENTES PREFERENCIAS DE LOS USUARIOS EN CUANTO DIETA, AHORRO O LIMITACIÓN DE ALIMENTOS. 
