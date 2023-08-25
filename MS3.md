@@ -23,6 +23,9 @@ We've deleted all the other ideas, except for two special mentions. We are setti
 ### 2.
 ![EmpathyMap](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/49533662/df3a1a88-ef53-4ce1-8e03-2e2805a921bd)
 
+### 2.
+### 2.
+
 ## 4. YX Personas.
 
 ### Javier
