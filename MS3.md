@@ -22,8 +22,9 @@ We've deleted all the other ideas, except for two special mentions. We are setti
 ![EmpathyMap](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/49533662/df3a1a88-ef53-4ce1-8e03-2e2805a921bd)
 
 ## 4. YX Personas.
-
+### Javier
 ![Persona](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/60121052/3a042337-c33a-4d4b-9a3a-4e538cc891a2)
+### Valentina
 ![1](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/49533662/470e1506-a554-49ab-9643-9f5bceb22b55)
 
 
