@@ -41,7 +41,7 @@ We've deleted all the other ideas, except for two special mentions. We are setti
 
 Make a mobile application that has all the restaurants near the university and the most famous restaurants that are a little further away. Restaurants will be in order of proximity. Each restaurant should have its menu, separated by sections and each product with its price. Also, a section dedicated to student reviews to find out how good this is.The solution must take into account the different preferences of the users in terms of diet, savings or limitation of food.
 
-Prototype solution: 
+Prototype solution: The application will be made for Android with the programming languages Flutter and Kotlin.
 
 <img width="1227" alt="image" src="https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/69613310/1dd651a7-5e38-4c54-a6f4-30a619776f8e">
 
