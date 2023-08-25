@@ -35,6 +35,6 @@ We've deleted all the other ideas, except for two special mentions. We are setti
 ### 2. Valentina
 ![1](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/49533662/470e1506-a554-49ab-9643-9f5bceb22b55)
 
-
+### 3. Vanessa
 
 ## 5. Solution description.
