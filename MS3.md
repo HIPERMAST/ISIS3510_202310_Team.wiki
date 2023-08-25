@@ -24,6 +24,8 @@ We've deleted all the other ideas, except for two special mentions. We are setti
 ![EmpathyMap](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/49533662/df3a1a88-ef53-4ce1-8e03-2e2805a921bd)
 
 ### 3.
+![Empathy Map - Juan Pablo](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/63476791/f4c86371-5655-4700-9163-70e4216ad90d)
+
 ### 4.
 ### 5.
 
