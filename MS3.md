@@ -38,6 +38,7 @@ We've deleted all the other ideas, except for two special mentions. We are setti
 ![1](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/49533662/470e1506-a554-49ab-9643-9f5bceb22b55)
 
 ### 3. Vanessa Albán
+![Persona Gastronomic Offer](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/69613310/f78c37eb-ca50-4d1b-882c-4b2ba73fee04)
 
 ## 5. Solution description.
 
