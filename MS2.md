@@ -14,7 +14,7 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 
 ##### University Gastronomic Offer
 * Santiago Bobadilla: [Interview Structure](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12374845/Interview.Structure.docx) and [Data Disclaimer](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/60121052/3a79ed13-8b8a-4f49-9697-345c122db643)
-* Melissa Contreras: [Interview Structure](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12388988/Interview.Structure.docx)
+* Melissa Contreras: [Interview Structure](https://github.com/HIPERMAST/ISIS3510_202310_Team/blob/main/Interviews/Melissa%20Contreras/Interview%20Structure.pdf)
 and [Data Disclaimer](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12386793/Consentimiento_Informado.pdf)
 
 ##### Class-Rooms as Study Rooms
@@ -36,8 +36,6 @@ and [Data Disclaimer](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12
 * [Santiago Bobadilla - Interview English Resume Video](https://youtu.be/ldY_D3DAKso)
 * [Santiago Bobadilla - Interview Spanish Full Audio](https://github.com/HIPERMAST/ISIS3510_202310_Team/blob/main/Interviews/Santiago%20Bobadilla/Interview.mp3)
 * [Melissa Contreras - Interview Audio](https://github.com/HIPERMAST/ISIS3510_202310_Team/blob/main/Interviews/Melissa%20Contreras/Interview.mp4)
-
-https://github.com/HIPERMAST/ISIS3510_202310_Team/blob/main/Interviews/Melissa%20Contreras/Interview%20Structure.pdf
 
 ##### Class-Rooms as Study Rooms
 * [Daniel Gómez - Interview Audio](https://github.com/HIPERMAST/ISIS3510_202310_Team/blob/main/Interviews/Daniel%20G%C3%B3mez/Entrevista-DanielGomez-LauraDuarte.m4a)
