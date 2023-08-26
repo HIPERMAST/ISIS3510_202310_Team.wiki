@@ -51,7 +51,7 @@ and [Data Disclaimer](https://github.com/HIPERMAST/ISIS3510_202310_Team/blob/mai
 
 ##### University Gastronomic Offer
 * [Santiago Bobadilla - Interview Situations](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12374880/Interview.Situations.docx)
-* [Melissa Contreras - Interview Situations](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12376074/Interview.Situations.docx)
+* [Melissa Contreras - Interview Situations](https://github.com/HIPERMAST/ISIS3510_202310_Team/blob/main/Interviews/Melissa%20Contreras/Interview_Situations.pdf)
 
 ##### Class-Rooms as Study Rooms
 * [Daniel Gómez - Interview Situations](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12380758/Interview.Situations.docx)
