@@ -30,6 +30,10 @@ We've deleted all the other ideas, except for two special mentions. We are setti
 ![[Empathy Map - Daniel](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/60227192/133ae4d9-3df0-4d2f-99d4-26d1f8931459)
 
 ### 5.
+![Empathy Map - Daniel Bernal](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/78066378/953c5674-d922-4efe-84e1-221df9adde18)
+
+
+
 
 ## 4. YX Personas.
 
