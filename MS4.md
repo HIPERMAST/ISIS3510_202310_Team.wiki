@@ -49,7 +49,19 @@ __ (1 tipo 1, 4 tipo 2, 3 tipo 3, 1 tipo 4 y 1 tipo 5) __
 
 ### Type 1
 
+**Question:** How long did the app take (ms) in average to load the page when a restaurant update there offer of the week.
+
+**Importance for the App:** This question is important to us because it directly affects the customer experience and satisfaction. A lower load time represente a better user experience to the user, specially when it's short of time.
+
+**Why this type:** It's directly relate to type 1 due that has to do with the app's resources and performance.
+
 ### Type 2
+
+**Question:** What is the more consult restaurants of the user?
+
+**Importance for the App:** This question is important to us cause it's on line with the main purpose of the app where the user can find gastronomic offer that fits it's desires. 
+
+**Why this type:** The user may want to recap what he usually get's for lunch and the price he end paying for it to decide at the moment what to do (User experience interaction).
 
 ### Type 3
 
