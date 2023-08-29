@@ -2,27 +2,21 @@
 
 ### Problem
 
-The University Gastronomic Offer problem revolves around the challenge of providing students with accessible and appealing lunch options on campus. Many students struggle with making a decision about where to have lunch, which might seem like a trivial matter but can have a significant impact on their daily routine and overall well-being. This issue is particularly pertinent in university settings where students often have limited time between classes and other commitments. The problem affects both newcomers who are unfamiliar with the available options and the routines of the campus, as well as experienced students who might be returning to studies after a hiatus or pursuing advanced degrees. Addressing this problem could not only enhance the dining experience for students but also contribute to a more efficient and productive academic environment by minimizing the time and energy spent on deciding where to eat.
+The University Gastronomic Offer problem revolves around the challenge of providing students with accessible and appealing lunch options near campus. Many students struggle with making a decision about where to have lunch, which might seem like a trivial matter but can have a significant impact on their daily routine and overall well-being. This issue is particularly pertinent in university settings where students often have limited time between classes and other commitments. The problem affects both newcomers who are unfamiliar with the available options and the routines of the campus, as well as experienced students who might be returning to studies after a hiatus or pursuing advanced degrees. Addressing this problem could not only enhance the dining experience for students but also contribute to a more efficient and productive academic environment by minimizing the time and energy spent on deciding where to eat, under complex restrictions of money, diets and group opinion.
 
 
 ### Solution
 
-Make a mobile application that has all the restaurants near the university and the most famous restaurants that are a little further away. Restaurants will be in order of proximity. Each restaurant should have its menu, separated by sections and each product with its price. Also, a section dedicated to student reviews to find out how good this is.The solution must take into account the different preferences of the users in terms of diet, savings or limitation of food.
+Make a mobile application that has all the restaurants near the university and the most famous restaurants that are a little further away. Restaurants will be in order of proximity. Each restaurant should have its menu, separated by sections and each product with its price. Also, a section dedicated to student reviews to find out how good this is. The solution must take into account the different preferences of the users in terms of diet, savings or limitation of food. Crafting a mobile application of this nature would undoubtedly redefine the culinary exploration for university attendees and gastronomes alike. It will ensures the user's ability to astutely decide their gastronomic destination.
 
-In the following image we can see how our solution would help our Personas:
-
-![PersonasResult](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/69613310/b6f489d4-de5c-43ee-a117-5a453dc6f1a4)
-
-Prototype solution: The application will be made for Android with the programming languages Flutter and Kotlin.
+Prototype solution.
+(Programming languages: Flutter and Kotlin.)
 
 <img width="1227" alt="image" src="https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/69613310/1dd651a7-5e38-4c54-a6f4-30a619776f8e">
-
-
 
 ## 2. Analytic Persona Profile
 
 ![Pa](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/60121052/70589703-cdc5-45c0-bfb0-c7428ed23f93)
-
 
 ## 3. Problems - Alternatives - Solutions
 
