@@ -47,4 +47,14 @@ Prototype solution: The application will be made for Android with the programmin
 
 __ (1 tipo 1, 4 tipo 2, 3 tipo 3, 1 tipo 4 y 1 tipo 5) __
 
+### Type 1
+
+### Type 2
+
+### Type 3
+
+### Type 4
+
+### Type 5
+
 ## 6. VD Map
