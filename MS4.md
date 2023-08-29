@@ -2,6 +2,8 @@
 
 ### Problem
 
+We will dive into the University Gastronomic Offer issue as our project focus. To break it down, we saw that some students have a tough time figuring out where to grab lunch. This hassle doesn't play favorites – it affects a bunch of us, hitting newbies trying to find their groove and even the seasoned students who've come back for a master's or after a long break.
+
 
 ### Solution
 
