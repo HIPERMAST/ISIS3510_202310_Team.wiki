@@ -2,7 +2,7 @@
 
 ### Problem
 
-We will dive into the University Gastronomic Offer issue as our project focus. To break it down, we saw that some students have a tough time figuring out where to grab lunch. This hassle doesn't play favorites – it affects a bunch of us, hitting newbies trying to find their groove and even the seasoned students who've come back for a master's or after a long break.
+The University Gastronomic Offer problem revolves around the challenge of providing students with accessible and appealing lunch options on campus. Many students struggle with making a decision about where to have lunch, which might seem like a trivial matter but can have a significant impact on their daily routine and overall well-being. This issue is particularly pertinent in university settings where students often have limited time between classes and other commitments. The problem affects both newcomers who are unfamiliar with the available options and the routines of the campus, as well as experienced students who might be returning to studies after a hiatus or pursuing advanced degrees. Addressing this problem could not only enhance the dining experience for students but also contribute to a more efficient and productive academic environment by minimizing the time and energy spent on deciding where to eat.
 
 
 ### Solution
