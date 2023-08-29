@@ -38,7 +38,7 @@ Prototype solution: The application will be made for Android with the programmin
 
 **Alternative:** He goes on social media and contacts all his friends and family, to see if they know a place.
 
-**Solution:** A mobile application that 
+**Solution:** A mobile application that has the gastronomic offer of each restaurant near the University.
 
 
 ## 4. Context Canvas
