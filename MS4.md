@@ -26,7 +26,19 @@ Prototype solution: The application will be made for Android with the programmin
 
 ### PAS 1
 
+**Problem:** She wanted to buy vegan lunch for her and his boyfriend, but she couldn't find a restaurant that is not that expensive. She doesn´t have the money to buy them so she pass lunch and wait to get home.
+
+**Alternative:** She can bring lunch from home and avoid to search for a good restaurant. For this, she depends on her or family time to cook.
+
+**Solution:** A place where she can see the gastronomic offer near her to select vegan food at a desire price.
+
 ### PAS 2
+
+**Problem:** He wants to eat some cheap balance food and save some money to go out the weekend. However, finding a restaurant that sells these types of requirements is time consuming and exhausting.
+
+**Alternative:** He goes on social media and contacts all his friends and family, to see if they know a place.
+
+**Solution:** A mobile application that 
 
 
 ## 4. Context Canvas
