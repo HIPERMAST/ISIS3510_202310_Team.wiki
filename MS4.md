@@ -5,6 +5,18 @@
 
 ### Solution
 
+Make a mobile application that has all the restaurants near the university and the most famous restaurants that are a little further away. Restaurants will be in order of proximity. Each restaurant should have its menu, separated by sections and each product with its price. Also, a section dedicated to student reviews to find out how good this is.The solution must take into account the different preferences of the users in terms of diet, savings or limitation of food.
+
+In the following image we can see how our solution would help our Personas:
+
+![PersonasResult](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/69613310/b6f489d4-de5c-43ee-a117-5a453dc6f1a4)
+
+Prototype solution: The application will be made for Android with the programming languages Flutter and Kotlin.
+
+<img width="1227" alt="image" src="https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/69613310/1dd651a7-5e38-4c54-a6f4-30a619776f8e">
+
+
+
 ## 2. Analytic Persona Profile
 
 
