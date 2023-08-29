@@ -21,6 +21,8 @@ Prototype solution: The application will be made for Android with the programmin
 
 ## 2. Analytic Persona Profile
 
+![Pa](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/60121052/70589703-cdc5-45c0-bfb0-c7428ed23f93)
+
 
 ## 3. Problems - Alternatives - Solutions
 
