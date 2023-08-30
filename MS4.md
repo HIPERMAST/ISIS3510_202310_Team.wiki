@@ -44,6 +44,14 @@ Prototype solution.
 
 **Solution:** An application that displays food prices along with the restaurant's menu offerings.
 
+### PAS 4
+
+**Problem:** He runs out of money for lunch at his favorite restaurant, and is looking for a place to go (probably just this time) where he can afford food with a reduced budget.
+
+**Alternative:** He could look for restaurants close to the university on social media, for example on the @restaurandes Instagram account.
+
+**Solution: An application that allows filtering restaurants near campus by prices.**
+
 ## 4. Context Canvas
 
 ## 5. Business Questions 
