@@ -50,7 +50,7 @@ Prototype solution.
 
 **Alternative:** He could look for restaurants close to the university on social media, for example on the @restaurandes Instagram account.
 
-**Solution: An application that allows filtering restaurants near campus by prices.**
+**Solution:** An application that allows filtering restaurants near campus by prices.**
 
 ## 4. Context Canvas
 
