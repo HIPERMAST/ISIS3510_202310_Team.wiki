@@ -36,6 +36,13 @@ Prototype solution.
 
 **Solution:** A mobile application that has the gastronomic offer of each restaurant near the University.
 
+### PAS 3
+
+**Problem:** His favorite restaurant near campus closed and he is looking for other options that adjust to his budget and sell the food he likes. But he does not want to eat in restaurants if he doesn't know the prices of the food.
+
+**Alternative:** He could try going to different restaurants and ask for the menu before order the meal.
+
+**Solution:** An application that displays food prices along with the restaurant's menu offerings.
 
 ## 4. Context Canvas
 
