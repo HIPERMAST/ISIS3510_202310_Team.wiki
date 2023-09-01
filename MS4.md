@@ -68,6 +68,22 @@ Prototype solution.
 
 **Solution:** A mobile app that show the location of the restaurants near campus.
 
+### PAS 7
+
+**Problem:** 
+
+**Alternative:** 
+
+**Solution:** 
+
+### PAS 8
+
+**Problem:** 
+
+**Alternative:** 
+
+**Solution:** 
+
 ## 4. Context Canvas
 
 ## 5. Business Questions 
