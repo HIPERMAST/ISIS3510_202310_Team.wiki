@@ -84,6 +84,38 @@ Prototype solution.
 
 **Solution:** 
 
+### PAS 9
+
+**Problem:** 
+
+**Alternative:** 
+
+**Solution:** 
+
+### PAS 10
+
+**Problem:** 
+
+**Alternative:** 
+
+**Solution:** 
+
+### PAS 11
+
+**Problem:** 
+
+**Alternative:** 
+
+**Solution:** 
+
+### PAS 12
+
+**Problem:** 
+
+**Alternative:** 
+
+**Solution:** 
+
 ## 4. Context Canvas
 
 ## 5. Business Questions 
