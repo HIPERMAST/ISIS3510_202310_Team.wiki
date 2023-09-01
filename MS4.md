@@ -90,6 +90,13 @@ __ (1 tipo 1, 4 tipo 2, 3 tipo 3, 1 tipo 4 y 1 tipo 5) __
 
 **Why this type:** The user may want to recap what he usually get's for lunch and the price he end paying for it to decide at the moment what to do (User experience interaction).
 
+
+**Question:** How can we optimize the app’s performance and user interface to ensure a smoother and more enjoyable searching experience for our customers??
+
+**Importance for the App:** When the user is looking for new gastronomic places the design and performance of the app is necessary for a better user experience.
+
+**Why this type:** This question focus in improving the user experience and his/her interactions with the whole app.
+
 ### Type 3
 
 ### Type 4
