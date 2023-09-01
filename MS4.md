@@ -52,6 +52,22 @@ Prototype solution.
 
 **Solution:** An application that allows filtering restaurants near campus by prices.**
 
+### PAS 5
+
+**Problem:** He has to eat a quick lunch because he just got out of class and he has a midterm in less than 20 minutes.
+
+**Alternative:** Ask his friends which are the restaurants that serve the fastest, or try eating from the vending machines in the university.
+
+**Solution:** A mobile app that show average serving time of the univeristy restaurants.
+
+### PAS 6
+
+**Problem:** He got recommended a new restaurant near the university, however, he does not have the address or know how to get there.
+
+**Alternative:** Ask people on campus if they know where the restaurant is.
+
+**Solution:** A mobile app that show the location of the restaurants near campus.
+
 ## 4. Context Canvas
 
 ## 5. Business Questions 
