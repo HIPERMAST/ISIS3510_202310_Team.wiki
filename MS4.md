@@ -22,7 +22,7 @@ Prototype solution.
 
 ### PAS 1
 
-**Problem:** She wanted to buy vegan lunch for her and his boyfriend, but she couldn't find a restaurant that is not that expensive. She doesn´t have the money to buy them so she pass lunch and wait to get home.
+**Problem:** She wanted to buy vegan lunch for her and his boyfriend, but she couldn't find a restaurant that is not that expensive. She doesn't have the money to buy them so she pass lunch and wait to get home.
 
 **Alternative:** She can bring lunch from home and avoid to search for a good restaurant. For this, she depends on her or family time to cook.
 
@@ -58,7 +58,7 @@ Prototype solution.
 
 **Alternative:** Ask his friends which are the restaurants that serve the fastest, or try eating from the vending machines in the university.
 
-**Solution:** A mobile app that show average serving time of the univeristy restaurants.
+**Solution:** A mobile app that show average serving time of the university restaurants.
 
 ### PAS 6
 
@@ -86,15 +86,15 @@ Prototype solution.
 
 ### PAS 9
 
-**Problem:** A student goes to a popular place to lunch near campus, unfortunately, since it's 12 p.m, the restaurant is crowded and there are too many orders to be prepared. She wants to eat as soon as possible so she won't be late to class.
+**Problem:** A student heads to a popular lunch spot near campus, but it's now 12 p.m., and the restaurant is crowded with a high volume of orders. She's concerned about the wait time and wants to have a quick meal to avoid being late for class.
 
-**Alternative:** Ask to a friend for a recommendation of a restaurant with less people waiting at that hour.
+**Alternative:** She considers seeking a recommendation from a friend for a restaurant with shorter waiting times during this busy hour.
 
-**Solution:** A mobile app that shows many restaurants near her location and filters by type of food, price, etc.
+**Solution:** To address this issue, a mobile app is proposed. The app provides a comprehensive list of nearby restaurants, allowing users to filter their options by factors such as food type, price range, and more.
 
 ### PAS 10
 
-**Problem:** A group of students always go to their favorite mexican food restaurant to lunch, however, they want to eat something healthier this time. They want to look up for a vegetarian or vegan option near campus.
+**Problem:** A group of students always go to their favorite Mexican food restaurant to lunch, however, they want to eat something healthier this time. They want to look up for a vegetarian or vegan option near campus.
 
 **Alternative:** Walk the nearby streets until they find an option with the food they're looking for.
 
@@ -162,15 +162,15 @@ Prototype solution.
 
 ####  Which are the less frequently used restaurant filters such as price, type of food, location, and others?
 
-- **Importance for the App:** Let the develope know which filters are not used by the users then we can consider to remove this functionality 
+- **Importance for the App:** Is essential because it informs the developer about the filters that users don't frequently use. Consequently, the developer can consider whether to retain or remove these less-utilized filtering functionalities. 
 
-- **Why this type:** The developer has to evaluate which are the core features he needs to mantain, so he may consider remove functionalities related to filtering that are not used.
+- **Why this type:** The developer has to evaluate which are the core features he needs to maintain, so he may consider remove functionalities related to filtering that are not used.
 
 ####  Which view of the application is the one in which the user spends the least time?
 
 - **Importance for the App:** Let developers know what application view is not being used consistently by the end user, so they can be removed or redesigned to increase usability.
 
-- **Why this type:** The developer has to evaluate which are the views he needs to mantain, so he may consider removing or redesigning those views that users see the least amount of time.
+- **Why this type:** The developer has to evaluate which are the views he needs to maintain, so he may consider removing or redesigning those views that users see the least amount of time.
 
 ####  Which section is more frequently used by users, 'My Favorites' or 'Promotions'?
 
