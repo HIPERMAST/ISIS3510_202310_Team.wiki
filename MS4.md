@@ -70,7 +70,7 @@ Prototype solution.
 
 ### PAS 7
 
-**Problem:** 
+**Problem:** A group of friends wants to lunch early but they don't know which restaurants are open. Also, they want to eat homemade food. However, they don't know what restaurants have this characteristics.
 
 **Alternative:** 
 
