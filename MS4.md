@@ -166,6 +166,13 @@ __ (1 tipo 1, 4 tipo 2, 3 tipo 3, 1 tipo 4 y 1 tipo 5) __
 
 - **Why this type:** The developer has to evaluate which are the core features he needs to mantain, so he may consider remove functionalities related to filtering that are not used.
 
+####  Which view of the application is the one in which the user spends the least time?
+
+- **Importance for the App:** Let developers know what application view is not being used consistently by the end user, so they can be removed or redesigned to increase usability.
+
+- **Why this type:** The developer has to evaluate which are the views he needs to mantain, so he may consider removing or redesigning those views that users see the least amount of time.
+
+
 ### Type 4
 
 #### Which were the students' favorite and most sold special offers during last month?
