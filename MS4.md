@@ -118,6 +118,8 @@ Prototype solution.
 
 ## 4. Context Canvas
 
+![ContextCanvas](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/69613310/1158c8fd-7f83-4647-9fcd-4ffc9251dfe7)
+
 ## 5. Business Questions 
 
 __ (1 tipo 1, 4 tipo 2, 3 tipo 3, 1 tipo 4 y 1 tipo 5) __
