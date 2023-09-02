@@ -86,11 +86,11 @@ Prototype solution.
 
 ### PAS 9
 
-**Problem:** 
+**Problem:** A student goes to a popular place to lunch near campus, unfortunately, since it's 12 p.m, the restaurant is crowded and there are too many orders to be prepared. She wants to eat as soon as possible so she won't be late to class.
 
-**Alternative:** 
+**Alternative:** Ask to a friend for a recommendation of a restaurant with less people waiting at that hour.
 
-**Solution:** 
+**Solution:** A mobile app that shows many restaurants near her location and filters by type of food, price, etc.
 
 ### PAS 10
 
