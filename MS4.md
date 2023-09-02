@@ -70,19 +70,19 @@ Prototype solution.
 
 ### PAS 7
 
-**Problem:** A group of friends wants to lunch early but they don't know which restaurants are open. Also, they want to eat homemade food. However, they don't know what restaurants have this characteristics.
+**Problem:** A group of friends wants to have lunch at 11:00 a.m. They don't know which restaurants are open. Also, they want to eat homemade food. However, they don't know what restaurants have this characteristics.
 
-**Alternative:** 
+**Alternative:** Walk to the restaurants they know have homemade food.
 
-**Solution:** 
+**Solution:** An application that shows the restaurants with homemade food and their schedules.
 
 ### PAS 8
 
-**Problem:** A group of 10 friends wants to lunch but they don't know if the restaurant they want have 
+**Problem:** A group of 10 friends wants to have lunch in an specific restaurant that is a bit far. They don't know if the restaurant they want has a table with enough chairs.
 
-**Alternative:** 
+**Alternative:** Go to the restaurant and take the risk.
 
-**Solution:** 
+**Solution:** An application that shows the seats available.
 
 ### PAS 9
 
