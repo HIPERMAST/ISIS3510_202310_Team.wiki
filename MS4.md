@@ -124,7 +124,7 @@ __ (1 tipo 1, 4 tipo 2, 3 tipo 3, 1 tipo 4 y 1 tipo 5) __
 
 ### Type 1
 
-**Question:** How long did the app take (ms) in average to load the page when a restaurant updates their offer of the week?
+#### How long did the app take (ms) in average to load the page when a restaurant updates their offer of the week?
 
 **Importance for the App:** This question is important to us because it directly affects the customer experience and satisfaction. A lower load time represent a better user experience to the user, specially when it's short of time.
 
@@ -132,21 +132,21 @@ __ (1 tipo 1, 4 tipo 2, 3 tipo 3, 1 tipo 4 y 1 tipo 5) __
 
 ### Type 2
 
-**Question:** Which are the most frequently consulted restaurants of the user?
+#### Which are the most frequently consulted restaurants of the user?
 
 **Importance for the App:** This question is important to us cause it's on line with the main purpose of the app: the user can find gastronomic offer that fits it's desires. 
 
 **Why this type:** The user may want to recap what he usually get's for lunch and the price he end paying for it to decide at the moment what to do (User experience interaction).
 
 
-**Question:** How can we optimize the app’s performance and user interface to ensure a smoother and more enjoyable searching experience for our customers??
+#### How can we optimize the app’s performance and user interface to ensure a smoother and more enjoyable searching experience for our customers??
 
 **Importance for the App:** When the user is looking for new gastronomic places the design and performance of the app is necessary for a better user experience.
 
 **Why this type:** This question focus in improving the user experience and his/her interactions with the whole app.
 
 
-**Question:** What is the type of food most searched by the user?
+#### What is the type of food most searched by the user?
 
 **Importance for the App:** The question is important because part of the added value of the app is to give insights about user consume 
 
@@ -160,7 +160,7 @@ __ (1 tipo 1, 4 tipo 2, 3 tipo 3, 1 tipo 4 y 1 tipo 5) __
 
 ### Type 3
 
-**Question:**  Which ar the less frequently used restaurant filters such as price, type of food, location, and others?
+####  Which ar the less frequently used restaurant filters such as price, type of food, location, and others?
 
 **Importance for the App:** Let the develope know which filters are not used by the users then we can consider to remove this functionality 
 
