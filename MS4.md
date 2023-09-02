@@ -139,11 +139,11 @@ __ (1 tipo 1, 4 tipo 2, 3 tipo 3, 1 tipo 4 y 1 tipo 5) __
 - **Why this type:** The user may want to recap what he usually get's for lunch and the price he end paying for it to decide at the moment what to do (User experience interaction).
 
 
-#### How can we optimize the app’s performance and user interface to ensure a smoother and more enjoyable searching experience for our customers??
+#### What are the restaurants that offer promotions or discounts on the day?
 
-- **Importance for the App:** When the user is looking for new gastronomic places the design and performance of the app is necessary for a better user experience.
+- **Importance for the App:** When the user is searching for new dining places on a tight budget, having access to various discounts and daily deals is beneficial for their knowledge.
 
-- **Why this type:** This question focus in improving the user experience and his/her interactions with the whole app.
+- **Why this type:** This question focuses on improving the user experience by showing the user the different places that have discounts on the day.
 
 
 #### What is the type of food most searched by the user?
@@ -171,6 +171,12 @@ __ (1 tipo 1, 4 tipo 2, 3 tipo 3, 1 tipo 4 y 1 tipo 5) __
 - **Importance for the App:** Let developers know what application view is not being used consistently by the end user, so they can be removed or redesigned to increase usability.
 
 - **Why this type:** The developer has to evaluate which are the views he needs to mantain, so he may consider removing or redesigning those views that users see the least amount of time.
+
+####  Which section is more frequently used by users, 'My Favorites' or 'Promotions'?
+
+- **Importance for the App:** The developers need this information in order to adjust the view's structure, considering the most frequently used section.
+
+- **Why this type:** Because the user experience is enhanced when developers redesign the view accordingly, but the data is not shown to the user.
 
 
 ### Type 4
