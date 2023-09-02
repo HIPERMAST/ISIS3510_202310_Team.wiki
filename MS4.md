@@ -122,8 +122,6 @@ Prototype solution.
 
 ## 5. Business Questions 
 
-__ (1 tipo 1, 4 tipo 2, 3 tipo 3, 1 tipo 4 y 1 tipo 5) __
-
 ### Type 1
 
 #### How long did the app take (ms) in average to load the page when a restaurant updates their offer of the week?
