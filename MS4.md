@@ -94,11 +94,11 @@ Prototype solution.
 
 ### PAS 10
 
-**Problem:** 
+**Problem:** A group of students always go to their favorite mexican food restaurant to lunch, however, they want to eat something healthier this time. They want to look up for a vegetarian or vegan option near campus.
 
-**Alternative:** 
+**Alternative:** Walk the nearby streets until they find an option with the food they're looking for.
 
-**Solution:** 
+**Solution:** A mobile app with the nearby gastronomic offer with available vegetarian or vegan filters, so they can find restaurants that satisfy their needs.
 
 ### PAS 11
 
