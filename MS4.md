@@ -148,7 +148,7 @@ __ (1 tipo 1, 4 tipo 2, 3 tipo 3, 1 tipo 4 y 1 tipo 5) __
 
 #### What is the type of food most searched by the user?
 
-#### **Importance for the App:** The question is important because part of the added value of the app is to give insights about user consume 
+- **Importance for the App:** The question is important because part of the added value of the app is to give insights about user consume 
 
 - **Why this type:** For the user is important to know what type of food he usually eat for establishing his food taste.
 
@@ -160,7 +160,7 @@ __ (1 tipo 1, 4 tipo 2, 3 tipo 3, 1 tipo 4 y 1 tipo 5) __
 
 ### Type 3
 
-####  Which ar the less frequently used restaurant filters such as price, type of food, location, and others?
+####  Which are the less frequently used restaurant filters such as price, type of food, location, and others?
 
 - **Importance for the App:** Let the develope know which filters are not used by the users then we can consider to remove this functionality 
 
