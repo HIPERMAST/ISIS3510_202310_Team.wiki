@@ -78,7 +78,7 @@ Prototype solution.
 
 ### PAS 8
 
-**Problem:** 
+**Problem:** A group of 10 friends wants to lunch but they don't know if the restaurant they want have 
 
 **Alternative:** 
 
