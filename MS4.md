@@ -132,9 +132,9 @@ __ (1 tipo 1, 4 tipo 2, 3 tipo 3, 1 tipo 4 y 1 tipo 5) __
 
 ### Type 2
 
-**Question:** What is the more consult restaurants of the user?
+**Question:** What is the most frequently consulted restaurants of the user?
 
-**Importance for the App:** This question is important to us cause it's on line with the main purpose of the app where the user can find gastronomic offer that fits it's desires. 
+**Importance for the App:** This question is important to us cause it's on line with the main purpose of the app: the user can find gastronomic offer that fits it's desires. 
 
 **Why this type:** The user may want to recap what he usually get's for lunch and the price he end paying for it to decide at the moment what to do (User experience interaction).
 
