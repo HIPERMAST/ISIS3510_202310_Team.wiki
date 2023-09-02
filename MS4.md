@@ -102,19 +102,19 @@ Prototype solution.
 
 ### PAS 11
 
-**Problem:** 
+**Problem:** A group of friends gets out of class very late at night and wants to dine at a restaurant. However, it's unsafe to walk on the dark streets, and they are unsure about which places are open near the university.
 
-**Alternative:** 
+**Alternative:** Use a delivery app and dine on the university campus.
 
-**Solution:** 
+**Solution:** A mobile app that shows the availability of the restaurants and which ones are open.
 
 ### PAS 12
 
-**Problem:** 
+**Problem:** A student has difficulty finding directions, often gets lost, and struggles to find places because he has trouble orienting himself.
 
-**Alternative:** 
+**Alternative:** The student opens a map on his cellphone to get directions to where he needs to go.
 
-**Solution:** 
+**Solution:** An app in which each place has its address and its location on a map, providing the minimum route to get to the place.
 
 ## 4. Context Canvas
 
