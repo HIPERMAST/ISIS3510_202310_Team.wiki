@@ -154,7 +154,7 @@ __ (1 tipo 1, 4 tipo 2, 3 tipo 3, 1 tipo 4 y 1 tipo 5) __
 
 - **Why this type:** For the user is important to know what type of food he usually eat for establishing his food taste.
 
-#### **Question:** What are the top-rated restaurants near campus?
+#### What are the top-rated restaurants near campus?
 
 - **Importance for the App:** To satisfy this data-drive question, the app need to have a rating feature. 
 
