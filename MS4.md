@@ -168,6 +168,12 @@ __ (1 tipo 1, 4 tipo 2, 3 tipo 3, 1 tipo 4 y 1 tipo 5) __
 
 ### Type 4
 
+#### Which were the students' favorite and most sold special offers during last month?
+
+- **Importance for the App:** This information is important for third-party companies, such as restaurants or bars, because they can see the special offers students feel the most interested in. 
+
+- **Why this type:** We, as a business, can make profit from selling this data to restaurant managers so that they can make decisions about what special offers to sell.
+
 ### Type 5
 
 ## 6. VD Map
