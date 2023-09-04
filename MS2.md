@@ -42,7 +42,6 @@ and [Data Disclaimer](https://github.com/HIPERMAST/ISIS3510_202310_Team/blob/mai
 
 ##### Events and Activities in the university
 * [Daniel Bernal - Interview Audio](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/69613310/dab37cbb-2b91-498c-ba4c-751114078eb8)
-
 * [Daniel Martínez - Interview Audio](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/69613310/07387685-d848-4dcb-856b-6a418aacdd62)
 
 ##### Find Tutors
