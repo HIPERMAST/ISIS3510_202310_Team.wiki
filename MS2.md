@@ -40,8 +40,6 @@ and [Data Disclaimer](https://github.com/HIPERMAST/ISIS3510_202310_Team/blob/mai
 ##### Class-Rooms as Study Rooms
 * [Daniel Gómez - Interview Audio](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/69613310/acb5f597-15b9-46ec-8a8a-1a0773437df2)
 
-
-
 ##### Events and Activities in the university
 * [Daniel Bernal - Interview Audio](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/69613310/dab37cbb-2b91-498c-ba4c-751114078eb8)
 
