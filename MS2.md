@@ -37,9 +37,6 @@ and [Data Disclaimer](https://github.com/HIPERMAST/ISIS3510_202310_Team/blob/mai
 * [Santiago Bobadilla - Interview Spanish Full Audio](https://github.com/HIPERMAST/ISIS3510_202310_Team/blob/main/Interviews/Santiago%20Bobadilla/Interview.mp3)
 * [Melissa Contreras - Interview Audio](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/69613310/7937c656-7652-459f-9900-478d7443f00c)
 
-
-
-
 ##### Class-Rooms as Study Rooms
 * [Daniel Gómez - Interview Audio](https://github.com/HIPERMAST/ISIS3510_202310_Team/blob/main/Interviews/Daniel%20G%C3%B3mez/Entrevista-DanielGomez-LauraDuarte.m4a)
 
