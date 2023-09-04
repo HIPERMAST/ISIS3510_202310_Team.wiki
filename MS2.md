@@ -30,7 +30,7 @@ and [Data Disclaimer](https://github.com/HIPERMAST/ISIS3510_202310_Team/blob/mai
 ### 3. Interviews
 
 #### Interviews Summary
-* [Interviews Summary Audio](https://github.com/HIPERMAST/ISIS3510_202310_Team/blob/main/Interviews/InterviewSummary.mp3) 
+* [Interviews Summary Audio](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/69613310/08c2bf67-94a3-4b49-831f-94ceaa0dea50)
 
 ##### University Gastronomic Offer
 * [Santiago Bobadilla - Interview English Resume Video](https://youtu.be/ldY_D3DAKso)
