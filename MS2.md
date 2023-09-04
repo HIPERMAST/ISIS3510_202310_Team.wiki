@@ -34,18 +34,21 @@ and [Data Disclaimer](https://github.com/HIPERMAST/ISIS3510_202310_Team/blob/mai
 
 ##### University Gastronomic Offer
 * [Santiago Bobadilla - Interview English Resume Video](https://youtu.be/ldY_D3DAKso)
-* [Santiago Bobadilla - Interview Spanish Full Audio](https://github.com/HIPERMAST/ISIS3510_202310_Team/blob/main/Interviews/Santiago%20Bobadilla/Interview.mp3)
+* [Santiago Bobadilla - Interview Spanish Full Audio](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/69613310/5f2e4eed-8ed8-4831-8cb1-197ff4bcd75d)
 * [Melissa Contreras - Interview Audio](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/69613310/7937c656-7652-459f-9900-478d7443f00c)
 
 ##### Class-Rooms as Study Rooms
-* [Daniel Gómez - Interview Audio](https://github.com/HIPERMAST/ISIS3510_202310_Team/blob/main/Interviews/Daniel%20G%C3%B3mez/Entrevista-DanielGomez-LauraDuarte.m4a)
+* [Daniel Gómez - Interview Audio](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/69613310/acb5f597-15b9-46ec-8a8a-1a0773437df2)
+
+
 
 ##### Events and Activities in the university
-* [Daniel Bernal - Interview Audio](https://github.com/HIPERMAST/ISIS3510_202310_Team/tree/f5a38a2887f0f65dd1ff1223ee03df995fc0a97f/Interviews/Daniel%20Bernal)
-* [Daniel Martínez - Interview Audio](https://github.com/HIPERMAST/ISIS3510_202310_Team/blob/main/Interviews/Daniel%20Martinez/Interview-DanielMartinez.mp4)
+* [Daniel Bernal - Interview Audio](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/69613310/dab37cbb-2b91-498c-ba4c-751114078eb8)
+
+* [Daniel Martínez - Interview Audio](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/69613310/07387685-d848-4dcb-856b-6a418aacdd62)
 
 ##### Find Tutors
-* [Juan Pablo Martinez - Interview Audio](https://github.com/HIPERMAST/ISIS3510_202310_Team/tree/main/Interviews/Juan%20Pablo%20Martinez)
+* [Juan Pablo Martinez - Interview Audio](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/69613310/8fffb128-aa41-4d95-a7bf-2eb6cd79fd8b)
 
 ### 4. Interview Situations
 
