@@ -309,29 +309,91 @@ Our University Gastronomic Offer mobile application offers a one-stop solution t
 
 **Daniel Andrés Bernal Cáceres**
 
-* 
+* Redaction and improvement of Wiki Organization
+* 1 Interview and Interview Analysis
+* Contribution in 1 of the journey maps
+* Participate in the brainstorming process while selecting the problem and solution.
+* 2 Business questions
+* 2 Functional scenarios
+* 2 Quality scenarios
+* Creation of 2 PAS
+* 1 Empathy map
+* Contribution to the creation of a Persona
+* Contribution of the development of Context Canvas
 
 **Juan Pablo Martinez Pineda**
 
-* 
+* Redaction and improvement of Wiki Organization
+* 1 Interview and Interview Analysis
+* Contribution in 1 of the journey maps
+* Participate in the brainstorming process while selecting the problem and solution.
+* 2 Business questions
+* 2 Functional scenarios
+* 2 Quality scenarios
+* Creation of 2 PAS
+* 1 Empathy map
+* Contribution to the creation of a Persona
+* Contribution of the development of Context Canvas
 
 **Daniel Fernando Gómez Barrera**
 
-*
+* Redaction and improvement of Wiki Organization
+* 1 Interview and Interview Analysis
+* Contribution in 1 of the journey maps
+* Participate in the brainstorming process while selecting the problem and solution.
+* 2 Business questions
+* 2 Functional scenarios
+* 2 Quality scenarios
+* Creation of 2 PAS
+* 1 Empathy map
+* Contribution to the creation of a Persona
+* Contribution of the development of Context Canvas
 
 **Melissa Lizeth Contreras Rojas**
 
-*
+* Redaction and improvement of Wiki Organization
+* 1 Interview and Interview Analysis
+* Contribution in 1 of the journey maps
+* Participate in the brainstorming process while selecting the problem and solution.
+* 2 Business questions
+* 2 Functional scenarios
+* 2 Quality scenarios
+* Creation of 2 PAS
+* 1 Empathy map
+* Contribution to the creation of a Persona
+* Contribution of the development of Context Canvas
 
 **Santiago Bobadilla Suarez**
 
-*
+* Redaction and improvement of Wiki Organization
+* 1 Interview and Interview Analysis
+* Contribution in 1 of the journey maps
+* Participate in the brainstorming process while selecting the problem and solution.
+* 2 Business questions
+* 2 Functional scenarios
+* 2 Quality scenarios
+* Creation of 2 PAS
+* 1 Empathy map
+* Contribution to the creation of a Persona
+* Contribution of the development of Context Canvas
 
 **Daniel Martínez Calle**
 
-*
+* Redaction and improvement of Wiki Organization
+* 1 Interview and Interview Analysis
+* Contribution in 1 of the journey maps
+* Participate in the brainstorming process while selecting the problem and solution.
+* 2 Business questions
+* 2 Functional scenarios
+* 2 Quality scenarios
+* Creation of 2 PAS
+* 1 Empathy map
+* Contribution to the creation of a Persona
+* Contribution of the development of Context Canvas
+
 
 
 # Amends of MS's
 
 * MS2 -> All derivables to PDF.
+* MS4 -> Amend Analytic Persona
