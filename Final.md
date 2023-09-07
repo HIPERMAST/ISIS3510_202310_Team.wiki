@@ -237,7 +237,39 @@ Prototype solution.
 
 # 10. Functionality Scenarios
 
+### 1
+
+#### **Context**: 
+
+#### **User Action**:
+
+### **System Response**:
+
+### **Execution Context**:
+
+### 2
+
+#### **Context**: 
+
+#### **User Action**:
+
+### **System Response**:
+
+### **Execution Context**:
+
 # 11. Quality Scenarios
+
+### 1
+
+#### **Scenario Name**:
+
+#### **Quality Attributes**:
+
+#### **App Status and Context**:
+
+#### **Changes in the Context**:
+
+#### **System Reaction**:
 
 # Ethics Component
 
