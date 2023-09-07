@@ -12,9 +12,9 @@ Key Features:
 
 * **Comprehensive Restaurant Listings:** Our app provides a complete list of restaurants near the university, including the most popular ones located a bit further away. Restaurants are sorted by proximity, making it easy for users to find nearby options.
 
-* **Detailed Menus: **Each restaurant on our app features a detailed menu, organized into sections for easy navigation. Users can browse through the offerings, view prices, and plan their meals accordingly.
+* **Detailed Menus:** Each restaurant on our app features a detailed menu, organized into sections for easy navigation. Users can browse through the offerings, view prices, and plan their meals accordingly.
 
-* **Student Reviews: **To ensure transparency and help users make informed decisions, we incorporate a dedicated section for student reviews. This allows users to gauge the quality and popularity of each restaurant based on real experiences from their peers.
+* **Student Reviews:** To ensure transparency and help users make informed decisions, we incorporate a dedicated section for student reviews. This allows users to gauge the quality and popularity of each restaurant based on real experiences from their peers.
 
 * **Customized Preferences:** We understand that students have diverse dietary preferences, financial constraints, and food limitations. Our app takes these factors into account, allowing users to filter and search for restaurants that align with their specific needs, whether it's budget-friendly options, dietary restrictions, or group preferences.
 
@@ -34,7 +34,7 @@ Our University Gastronomic Offer mobile application offers a one-stop solution t
 
 * **Boosted Academic Productivity:** Our solution simplifies the dining decision-making, letting students swiftly pick their meals. This means they can concentrate better on their studies and other tasks, making their academic life more productive.
 
-* **Culinary Exploration: **Our app encourages culinary exploration by introducing students to a wide range of restaurants, including hidden gems that might be slightly farther from campus. This promotes a diverse dining experience.
+* **Culinary Exploration:** Our app encourages culinary exploration by introducing students to a wide range of restaurants, including hidden gems that might be slightly farther from campus. This promotes a diverse dining experience.
 
 
 ### Revenue Model
