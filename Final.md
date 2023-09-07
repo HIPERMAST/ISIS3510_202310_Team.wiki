@@ -288,22 +288,30 @@ Prototype solution.
 # Individual Contributions
 
 **Daniel Andrés Bernal Cáceres**
+
 * 
 
 **Juan Pablo Martinez Pineda**
+
 * 
 
 **Daniel Fernando Gómez Barrera**
+
 *
 
 **Melissa Lizeth Contreras Rojas**
+
 *
 
 **Santiago Bobadilla Suarez**
+
 *
 
 **Daniel Martínez Calle**
+
 *
 
 
 # Amends of MS's
+
+* MS2 -> All derivables to PDF.
