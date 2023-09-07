@@ -243,7 +243,7 @@ Prototype solution.
 
 #### **User Action**: I go into this new app and search for vegetarian restaurants near my location.
 
-#### **System Response**: The app shows me the restaurants that are near my location. Each restaurant includes the offer, prices, and location.
+#### **System Response**: The app shows me the restaurants that are near my location. Each restaurant includes the offer, prices, and location. Filter by type of offer.
 
 #### **Execution Context**: The user is sending requests to search for specific type of restaurants in the app. 
 
@@ -251,11 +251,11 @@ Prototype solution.
 
 #### **Context**: Jeferson is in the sixth week of the semester and is a scholarship student. He's also a part of the soccer selection team. Jeferson decided to investigate all the restaurants he had heard of. However, he soon realized that most of them didn't offer balanced meals or were too expensive for his budget. Then, he heard about a new app and discovered all the restaurant offers he needed, along with their prices. He's thrilled that he can now save some money and still enjoy quality meals, which will help him perform well on the university team.
 
-#### **User Action**:
+#### **User Action**: He enters the new app and searches for affordable restaurants while assessing whether they offer balanced meals.
 
-#### **System Response**:
+#### **System Response**: The app shows me the restaurants that are near my location. Each restaurant includes the offer, prices, and location. Filter by price of the offer.
 
-#### **Execution Context**:
+#### **Execution Context**: The user is sending requests to search for specific restaurants in the app base on his budget.
 
 # 11. Quality Scenarios
 
