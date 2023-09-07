@@ -239,49 +239,49 @@ Prototype solution.
 
 ### 1
 
-#### **Context**: I just finished university after a long day of classes and just realized that I missed lunch due to all the work I had to do. I don't have much time to buy food, and I can't eat meat because I'm a vegetarian. I also have a work meeting as an assistant teacher. That's why I opened this new app and searched for vegetarian restaurants in the area. The app showed me the available options, their prices, and how far they were from my location. I'm thrilled that I can now purchase the lunch I need, which is of good quality and conveniently close to me.
+**Context:** I just finished university after a long day of classes and just realized that I missed lunch due to all the work I had to do. I don't have much time to buy food, and I can't eat meat because I'm a vegetarian. I also have a work meeting as an assistant teacher. That's why I opened this new app and searched for vegetarian restaurants in the area. The app showed me the available options, their prices, and how far they were from my location. I'm thrilled that I can now purchase the lunch I need, which is of good quality and conveniently close to me.
 
-#### **User Action**: I go into this new app and search for vegetarian restaurants near my location.
+**User Action:** I go into this new app and search for vegetarian restaurants near my location.
 
-#### **System Response**: The app shows me the restaurants that are near my location. Each restaurant includes the offer, prices, and location. Filter by type of offer.
+**System Response**: The app shows me the restaurants that are near my location. Each restaurant includes the offer, prices, and location. Filter by type of offer.
 
-#### **Execution Context**: The user is sending requests to search for specific type of restaurants in the app. 
+**Execution Context:** The user is sending requests to search for specific type of restaurants in the app. 
 
 ### 2
 
-#### **Context**: Jeferson is in the sixth week of the semester and is a scholarship student. He's also a part of the soccer selection team. Jeferson decided to investigate all the restaurants he had heard of. However, he soon realized that most of them didn't offer balanced meals or were too expensive for his budget. Then, he heard about a new app and discovered all the restaurant offers he needed, along with their prices. He's thrilled that he can now save some money and still enjoy quality meals, which will help him perform well on the university team.
+**Context:** Jeferson is in the sixth week of the semester and is a scholarship student. He's also a part of the soccer selection team. Jeferson decided to investigate all the restaurants he had heard of. However, he soon realized that most of them didn't offer balanced meals or were too expensive for his budget. Then, he heard about a new app and discovered all the restaurant offers he needed, along with their prices. He's thrilled that he can now save some money and still enjoy quality meals, which will help him perform well on the university team.
 
-#### **User Action**: He enters the new app and searches for affordable restaurants while assessing whether they offer balanced meals.
+**User Action:** He enters the new app and searches for affordable restaurants while assessing whether they offer balanced meals.
 
-#### **System Response**: The app shows me the restaurants that are near my location. Each restaurant includes the offer, prices, and location. Filter by price of the offer.
+**System Response:** The app shows me the restaurants that are near my location. Each restaurant includes the offer, prices, and location. Filter by price of the offer.
 
-#### **Execution Context**: The user is sending requests to search for specific restaurants in the app base on his budget.
+**Execution Context:** The user is sending requests to search for specific restaurants in the app base on his budget.
 
 # 11. Quality Scenarios
 
 ### 1
 
-#### **Scenario Name**: Screen Sizes
+**Scenario Name:** Screen Sizes
 
-#### **Quality Attributes**: Responsiveness
+**Quality Attributes:** Responsiveness
 
-#### **App Status and Context**: The app is displaying the home page.
+**App Status and Context:** The app is displaying the home page.
 
-#### **Changes in the Context**: The user is using the app in different screen size, depending on the day and what he is in.
+**Changes in the Context:** The user is using the app in different screen size, depending on the day and what he is in.
 
-#### **System Reaction**: The display information resize depending on the screen of the device.
+**System Reaction:** The display information resize depending on the screen of the device.
 
 ### 2
 
-#### **Scenario Name**: Overload System
+**Scenario Name:** Overload System
 
-#### **Quality Attributes**: Availability, Scalability
+**Quality Attributes:** Availability, Scalability
 
-#### **App Status and Context**: Is lunch time and a lot of users are looking for restaurants, so there is a high amount of request of the information to the database.
+**App Status and Context:** Is lunch time and a lot of users are looking for restaurants, so there is a high amount of request of the information to the database.
 
-#### **Changes in the Context**: Due to the high increment of people, the system overload and the main database fail.
+**Changes in the Context:** Due to the high increment of people, the system overload and the main database fail.
 
-#### **System Reaction**: Overload system and goes to failover of database.
+**System Reaction:** Overload system and goes to failover of database.
 
 # Ethics Component
 
