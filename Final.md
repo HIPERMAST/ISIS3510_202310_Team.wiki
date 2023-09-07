@@ -239,23 +239,23 @@ Prototype solution.
 
 ### 1
 
-#### **Context**: 
+#### **Context**: I just finished university after a long day of classes and just realized that I missed lunch due to all the work I had to do. I don't have much time to buy food, and I can't eat meat because I'm a vegetarian. I also have a work meeting as an assistant teacher. That's why I opened this new app and searched for vegetarian restaurants in the area. The app showed me the available options, their prices, and how far they were from my location. I'm thrilled that I can now purchase the lunch I need, which is of good quality and conveniently close to me.
 
-#### **User Action**:
+#### **User Action**: I go into this new app and search for vegetarian restaurants near my location.
 
-### **System Response**:
+#### **System Response**: The app shows me the restaurants that are near my location. Each restaurant includes the offer, prices, and location.
 
-### **Execution Context**:
+#### **Execution Context**: The user is sending requests to search for specific type of restaurants in the app. 
 
 ### 2
 
-#### **Context**: 
+#### **Context**: Jeferson is in the sixth week of the semester and is a scholarship student. He's also a part of the soccer selection team. Jeferson decided to investigate all the restaurants he had heard of. However, he soon realized that most of them didn't offer balanced meals or were too expensive for his budget. Then, he heard about a new app and discovered all the restaurant offers he needed, along with their prices. He's thrilled that he can now save some money and still enjoy quality meals, which will help him perform well on the university team.
 
 #### **User Action**:
 
-### **System Response**:
+#### **System Response**:
 
-### **Execution Context**:
+#### **Execution Context**:
 
 # 11. Quality Scenarios
 
