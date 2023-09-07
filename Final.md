@@ -261,15 +261,27 @@ Prototype solution.
 
 ### 1
 
-#### **Scenario Name**:
+#### **Scenario Name**: Screen Sizes
 
-#### **Quality Attributes**:
+#### **Quality Attributes**: Responsiveness
 
-#### **App Status and Context**:
+#### **App Status and Context**: The app is displaying the home page.
 
-#### **Changes in the Context**:
+#### **Changes in the Context**: The user is using the app in different screen size, depending on the day and what he is in.
 
-#### **System Reaction**:
+#### **System Reaction**: The display information resize depending on the screen of the device.
+
+### 2
+
+#### **Scenario Name**: Overload System
+
+#### **Quality Attributes**: Availability, Scalability
+
+#### **App Status and Context**: Is lunch time and a lot of users are looking for restaurants, so there is a high amount of request of the information to the database.
+
+#### **Changes in the Context**: Due to the high increment of people, the system overload and the main database fail.
+
+#### **System Reaction**: Overload system and goes to failover of database.
 
 # Ethics Component
 
