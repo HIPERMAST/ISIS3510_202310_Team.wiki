@@ -136,7 +136,7 @@ Prototype solution.
 ![Persona Gastronomic Offer](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/69613310/f78c37eb-ca50-4d1b-882c-4b2ba73fee04)
 
 ### Analytics Persona
-![Pa](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/60121052/70589703-cdc5-45c0-bfb0-c7428ed23f93)
+![Persona](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/60121052/51e30669-c662-4ef2-bcdb-aa960ad14595)
 
 # 5. Empathy Maps
 
