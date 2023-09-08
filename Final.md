@@ -193,6 +193,12 @@ If the restaurant want to add a on app sales functionality (for example a pick &
 
 - **Why this type:** It's directly relate to type 1 due that has to do with the app's resources and performance.
 
+#### How many app crashes were recorded over the past week?
+
+- **Importance for the App:** This question is important to the team because knowing if the app is crashing frequently is essential for us to take action and fix it. It helps us ensure a smoother user experience and maintain the app's reliability.
+
+- **Why this type:** It's type one because its response relates to the app's performance during user execution.
+
 ### Type 2
 
 #### Which are the most frequently consulted restaurants of the user?
