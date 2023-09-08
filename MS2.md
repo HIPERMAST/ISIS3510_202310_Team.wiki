@@ -23,7 +23,7 @@ and [Data Disclaimer](https://github.com/HIPERMAST/ISIS3510_202310_Team/blob/mai
 
 ##### Events and Activities in the university
 * Daniel Bernal: [Interview Structure](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12385375/InterviewStructure.docx) and [Data Disclaimer](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12386888/FormatoConsentimientoInformado.pdf)
-* Daniel Martínez: [Interview Structure](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12387208/Interview.Structure.docx) and [Data Disclaimer](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12387207/Interview.Consent.docx)
+* Daniel Martínez: [Interview Structure](https://github.com/HIPERMAST/ISIS3510_202310_Team/blob/main/Interviews/Daniel%20Martinez/Interview%20Structure.pdf) and [Data Disclaimer](https://github.com/HIPERMAST/ISIS3510_202310_Team/blob/main/Interviews/Daniel%20Martinez/Interview%20Consent.pdf)
 
 ##### Find Tutors
 * Juan Pablo Martinez: [Interview Structure](https://github.com/HIPERMAST/ISIS3510_202310_Team/blob/main/Interviews/Juan%20Pablo%20Martinez/Interview%20Structure%20-%20Juan%20Pablo.pdf) and [Data Disclaimer](https://github.com/HIPERMAST/ISIS3510_202310_Team/blob/main/Interviews/Juan%20Pablo%20Martinez/Consentimiento_Informado.pdf) 
