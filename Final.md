@@ -39,6 +39,12 @@ Our University Gastronomic Offer mobile application offers a one-stop solution t
 
 ### Revenue Model
 
+The main source of income that we propose for the application are ads, since we believe that being a solution with a massive purpose it would not make sense to charge and it would be better to be a freemium app, however, if the user does not want ads, they can pay a one-time fee to be ad-free in the app.  
+We define two main types of ads:  
+- Banner Ads: In some specific views it would make sense to have banner ads not necessarily related with the app, we opt for this type of ads because they are not invasive and would not affect the normal use of the app. 
+- Native Ads: In the search section or in the restaurant catalog, some owners might want to position their products in the first results, so we propose a monthly fee to appear in the top results (indicating to users that it is an advertisement).  
+
+
 
 # 2. Problem - Alternatives - Solution Structure
 
