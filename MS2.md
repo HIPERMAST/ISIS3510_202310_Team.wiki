@@ -59,7 +59,7 @@ and [Data Disclaimer](https://github.com/HIPERMAST/ISIS3510_202310_Team/blob/mai
 
 ##### Events and Activities in the university
 * [Daniel Bernal - Interview Situations](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12386776/InterviewSituations.docx)
-* [Daniel Martínez - Interview Situations](https://github.com/HIPERMAST/ISIS3510_202310_Team/files/12387435/Interview.Situations.docx)
+* [Daniel Martínez - Interview Situations](https://github.com/HIPERMAST/ISIS3510_202310_Team/blob/main/Interviews/Daniel%20Martinez/Interview%20Situations.pdf)
 
 
 ##### Find Tutors
