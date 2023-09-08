@@ -1,4 +1,4 @@
-# 1. Selection Problem
+# 1. Problem Selection
 
 ### Problem
 
