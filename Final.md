@@ -157,7 +157,7 @@ If the restaurant want to add a on app sales functionality (for example a pick &
 ![Persona](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/60121052/3a042337-c33a-4d4b-9a3a-4e538cc891a2)
 
 ### 2. Valentina Rodríguez 
-![Personna2Improved](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/49533662/4de91343-3e07-4b7a-b97a-b025b259d83a)
+![Personna2Improved](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/49533662/fec2a6a5-f37c-467b-8f77-b15d4f6d59b7)
 
 ### 3. Vanessa Albán
 ![Persona Gastronomic Offer](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/69613310/f78c37eb-ca50-4d1b-882c-4b2ba73fee04)
