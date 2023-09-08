@@ -277,6 +277,107 @@ Our University Gastronomic Offer mobile application offers a one-stop solution t
 
 **Execution Context:** The user is sending requests to search for specific restaurants in the app base on his budget.
 
+### 3
+
+**Context:** 
+
+**User Action:**
+
+**System Response:**
+
+**Execution Context:**
+
+### 4
+
+**Context:** 
+
+**User Action:**
+
+**System Response:**
+
+**Execution Context:**
+
+### 5
+
+**Context:** 
+
+**User Action:**
+
+**System Response:**
+
+**Execution Context:**
+
+### 6
+
+**Context:** 
+
+**User Action:**
+
+**System Response:**
+
+**Execution Context:**
+
+### 7
+
+**Context:** 
+
+**User Action:**
+
+**System Response:**
+
+**Execution Context:**
+
+### 8
+
+**Context:** 
+
+**User Action:**
+
+**System Response:**
+
+**Execution Context:**
+
+### 9
+
+**Context:** 
+
+**User Action:**
+
+**System Response:**
+
+**Execution Context:**
+
+### 10
+
+**Context:** 
+
+**User Action:**
+
+**System Response:**
+
+**Execution Context:**
+
+### 11
+
+**Context:** 
+
+**User Action:**
+
+**System Response:**
+
+**Execution Context:**
+
+### 12
+
+**Context:** 
+
+**User Action:**
+
+**System Response:**
+
+**Execution Context:**
+
+
 # 11. Quality Scenarios
 
 ### 1
@@ -302,6 +403,127 @@ Our University Gastronomic Offer mobile application offers a one-stop solution t
 **Changes in the Context:** Due to the high increment of people, the system overload and the main database fail.
 
 **System Reaction:** Overload system and goes to failover of database.
+
+### 3
+
+**Scenario Name:**
+
+**Quality Attributes:**
+
+**App Status and Context:**
+
+**Changes in the Context:**
+
+**System Reaction:**
+
+### 4
+
+**Scenario Name:**
+
+**Quality Attributes:**
+
+**App Status and Context:**
+
+**Changes in the Context:**
+
+**System Reaction:**
+
+### 5
+
+**Scenario Name:**
+
+**Quality Attributes:**
+
+**App Status and Context:**
+
+**Changes in the Context:**
+
+**System Reaction:**
+
+### 6
+
+**Scenario Name:**
+
+**Quality Attributes:**
+
+**App Status and Context:**
+
+**Changes in the Context:**
+
+**System Reaction:**
+
+### 7
+
+**Scenario Name:**
+
+**Quality Attributes:**
+
+**App Status and Context:**
+
+**Changes in the Context:**
+
+**System Reaction:**
+
+### 8
+
+**Scenario Name:**
+
+**Quality Attributes:**
+
+**App Status and Context:**
+
+**Changes in the Context:**
+
+**System Reaction:**
+
+### 9
+
+**Scenario Name:**
+
+**Quality Attributes:**
+
+**App Status and Context:**
+
+**Changes in the Context:**
+
+**System Reaction:**
+
+### 10
+
+**Scenario Name:**
+
+**Quality Attributes:**
+
+**App Status and Context:**
+
+**Changes in the Context:**
+
+**System Reaction:**
+
+### 11
+
+**Scenario Name:**
+
+**Quality Attributes:**
+
+**App Status and Context:**
+
+**Changes in the Context:**
+
+**System Reaction:**
+
+### 12
+
+**Scenario Name:**
+
+**Quality Attributes:**
+
+**App Status and Context:**
+
+**Changes in the Context:**
+
+**System Reaction:**
+
 
 # Ethics Component
 
