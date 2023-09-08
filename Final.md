@@ -286,7 +286,8 @@ If the restaurant want to add a on app sales functionality (for example a pick &
 
 ### 3
 
-**Context:** 
+**Context:** Sofía is currently in her second semester of studies, which keeps her quite busy. Her daily schedule is packed, leaving her with only a brief 30-minute lunch break. Unfortunately, she doesn't have the time to cook at home, and her parents don't shop for groceries very often. In other part, she's eager to try new dishes because her school's restaurant offered limited options. 
+She'd love to explore different restaurants, but due to her tight schedule, she needs to find ones located near her university. One day, she makes a new friend who introduces her to a convenient mobile application that allows her to quickly explore nearby restaurants around the university.
 
 **User Action:**
 
