@@ -297,7 +297,7 @@ I love to explore different restaurants, but due to my tight schedule, I need to
 
 ### 4
 
-**Context:** 
+**Context:** Vanessa, a 20-year-old visual arts student in her 7th semester at Andes University. She resides in Bogotá, Colombia, and is currently in a loving relationship. Vanessa's hectic student life leaves her with little time and energy for cooking, making her prefer dining out. However, being conscious of her budget and devoted to a vegan lifestyle, she's always on the lookout for nearby restaurants that offer affordable vegan options near her university. She recently discovered a mobile application that caters to her specific needs. This app allows her to effortlessly search for restaurants near Andes University that not only offer delicious vegan menus but also come with budget-friendly options.
 
 **User Action:**
 
