@@ -247,6 +247,12 @@ If the restaurant want to add a on app sales functionality (for example a pick &
 
 - **Why this type:** Because the user experience is enhanced when developers redesign the view accordingly, but the data is not shown to the user.
 
+####  What are the most widely used features provided by our competitors?
+
+- **Importance for the App:** This inquiry holds significance for our app as it helps us identify popular market trends in additional functionalities. If our app lacks these features, it allows us to consider incorporating them to stay competitive.
+
+- **Why this type:** It falls into category 3 since it assists the company in evaluating the necessity of introducing a new feature to the app.
+
 
 ### Type 4
 
