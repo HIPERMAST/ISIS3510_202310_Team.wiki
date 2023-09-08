@@ -276,9 +276,9 @@ If the restaurant want to add a on app sales functionality (for example a pick &
 
 ### 2
 
-**Context:** Jeferson is in the sixth week of the semester and is a scholarship student. He's also a part of the soccer selection team. Jeferson decided to investigate all the restaurants he had heard of. However, he soon realized that most of them didn't offer balanced meals or were too expensive for his budget. Then, he heard about a new app and discovered all the restaurant offers he needed, along with their prices. He's thrilled that he can now save some money and still enjoy quality meals, which will help him perform well on the university team.
+**Context:** I am in the sixth week of the semester, and I am a scholarship student. I'm also a part of the soccer selection team. I decided to investigate all the restaurants I had heard of. However, I soon realized that most of them didn't offer balanced meals or were too expensive for my budget. Then, I heard about a new app and discovered all the restaurant offers I needed, along with their prices. I'm thrilled that I can now save some money and still enjoy quality meals, which will help me perform well on the university team.
 
-**User Action:** He enters the new app and searches for affordable restaurants while assessing whether they offer balanced meals.
+**User Action:** I enter the new app and search for affordable restaurants while assessing whether they offer balanced meals.
 
 **System Response:** The app shows me the restaurants that are near my location. Each restaurant includes the offer, prices, and location. Filter by price of the offer.
 
