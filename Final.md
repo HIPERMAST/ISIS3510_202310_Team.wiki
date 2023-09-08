@@ -438,27 +438,27 @@ She'd love to explore different restaurants, but due to her tight schedule, she 
 
 ### 5
 
-**Scenario Name:**
+**Scenario Name:** Food Search Performance
 
-**Quality Attributes:**
+**Quality Attributes:** Performance
 
-**App Status and Context:**
+**App Status and Context:** The user is actively searching for food options within the app. Simultaneously, the user's smartphone has approximately 15 other applications running in the background, which is putting a strain on the device's resources.
 
-**Changes in the Context:**
+**Changes in the Context:** The user receives a notification from a social media application and decides to switch to the social media app, leaving the food app running in the background.
 
-**System Reaction:**
+**System Reaction:** Recognizing the user's multitasking behavior, the app intelligently preserves the user's search progress by caching the relevant information locally. This ensures that when the user returns to the app, they seamlessly resume their food search without losing any previously entered data or search results.
 
 ### 6
 
-**Scenario Name:**
+**Scenario Name:** Real-time Food Order Tracking
 
-**Quality Attributes:**
+**Quality Attributes:** Performance
 
-**App Status and Context:**
+**App Status and Context:** The user has just placed an order through the app and is eagerly awaiting their meal. They are using the app to track the status of their order in real-time.
 
-**Changes in the Context:**
+**Changes in the Context:** The user receives an urgent work-related call and needs to switch to a communication app (e.g., Slack) to participate in a conference call.
 
-**System Reaction:**
+**System Reaction:** The food delivery app continues to provide real-time order tracking updates in the background. It ensures that the user doesn't miss any critical updates about their order's status, such as preparation, dispatch, and estimated delivery time. When the user returns to the food delivery app after concluding their work call, they find the latest order information readily available, allowing for a seamless and uninterrupted food delivery experience.
 
 ### 7
 
