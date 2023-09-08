@@ -286,8 +286,8 @@ If the restaurant want to add a on app sales functionality (for example a pick &
 
 ### 3
 
-**Context:** Sofía is currently in her second semester of studies, which keeps her quite busy. Her daily schedule is packed, leaving her with only a brief 30-minute lunch break. Unfortunately, she doesn't have the time to cook at home, and her parents don't shop for groceries very often. In other part, she's eager to try new dishes because her school's restaurant offered limited options. 
-She'd love to explore different restaurants, but due to her tight schedule, she needs to find ones located near her university. One day, she makes a new friend who introduces her to a convenient mobile application that allows her to quickly explore nearby restaurants around the university.
+**Context:** I am currently in my second semester of studies, which keeps me quite busy. My daily schedule is packed, leaving me with only a brief 30-minute lunch break. Unfortunately, I don't have the time to cook at home, and my parents don't shop for groceries very often. In another part, I was eager to try new dishes because my school's restaurant offered limited options. 
+I love to explore different restaurants, but due to my tight schedule, I need to find ones located near my university. One day, I made a new friend who introduced me to a convenient mobile application that allows me to quickly explore nearby restaurants around the university. Through the app, I discovered a convenient way to view menus from various restaurants, check their proximity to my location, and access more information.
 
 **User Action:**
 
