@@ -307,9 +307,9 @@ I love to explore different restaurants, but due to my tight schedule, I need to
 
 ### 5
 
-**Context:** 
+**Context:**  Carlos, a 32-year-old fitness enthusiast who works as a software engineer in Bogotá. Carlos is committed to maintaining a healthy lifestyle, which includes regular exercise and a balanced diet. He's also a tech-savvy individual who values efficiency and convenience in managing his fitness and nutrition. Carlos recently discovered an exciting app that allows him to search for food items specifically tailored to his dietary preferences and fitness goals. With this new capability, Carlos can easily find foods that match his nutritional requirements, making it even more convenient for him to stay on track with his health-conscious lifestyle.
 
-**User Action:**
+**User Action:** 
 
 **System Response:**
 
