@@ -406,27 +406,27 @@ Our University Gastronomic Offer mobile application offers a one-stop solution t
 
 ### 3
 
-**Scenario Name:**
+**Scenario Name:** Connectivity issues while searching
 
-**Quality Attributes:**
+**Quality Attributes:** Eventual connectivity
 
-**App Status and Context:**
+**App Status and Context:** The user walks the campus while looking for a place to eat in the app
 
-**Changes in the Context:**
+**Changes in the Context:** The user enter in a zone with low connectivity
 
-**System Reaction:**
+**System Reaction:** Notify the user of connectivity issues and save the actual state to the local cache so the user can access the information offline.
 
 ### 4
 
-**Scenario Name:**
+**Scenario Name:** Connectivity issues while reviewing
 
-**Quality Attributes:**
+**Quality Attributes:** Eventual connectivity, resilience
 
-**App Status and Context:**
+**App Status and Context:** The user is reviewing a restaurant he went to and had bad service, he is using the restaurant wi-fi
 
-**Changes in the Context:**
+**Changes in the Context:** The restaurant owners finds out about the review and turns off the wi-fi
 
-**System Reaction:**
+**System Reaction:** The review is stored on the device and the submission process is queued to resume when the connection is resumed
 
 ### 5
 
