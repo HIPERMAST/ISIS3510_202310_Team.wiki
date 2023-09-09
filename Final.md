@@ -475,15 +475,15 @@ I love to explore different restaurants, but due to my tight schedule, I need to
 
 ### 7
 
-**Scenario Name:**
+**Scenario Name:** Low Luminosity Environment
 
-**Quality Attributes:**
+**Quality Attributes:** Usability
 
-**App Status and Context:**
+**App Status and Context:** The user is using the app to search for a restaurant during the evening in an area with minimal street lighting, resulting in low luminosity.
 
-**Changes in the Context:**
+**Changes in the Context:** The user's phone screen is set to automatic brightness adjustment, reducing screen brightness due to the low ambient light.
 
-**System Reaction:**
+**System Reaction:** The app detects the low luminosity environment and automatically adjusts its user interface to provide enhanced visibility in low-light conditions. This includes increasing text size, enhancing contrast, and enabling a dark mode option if available, ensuring that users can comfortably navigate the app and read restaurant information even in challenging lighting conditions.
 
 ### 8
 
