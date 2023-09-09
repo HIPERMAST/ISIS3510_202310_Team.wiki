@@ -362,13 +362,13 @@ I love to explore different restaurants, but due to my tight schedule, I need to
 
 ### 8
 
-**Context:** 
+**Context:** I'm in my last semester of university, so I know most places to eat. However, it is difficult to keep track of my favorite restaurants. A friend recommended the app to me and with it I can keep an eye on my favorite restaurants by logging into my account and seeing my information on favorite restaurants and consumption habits.
 
-**User Action:**
+**User Action:** I log into the app and look at my information
 
-**System Response:**
+**System Response:** If the username and password are correct show the account information, otherwise report that the credentials are invalid
 
-**Execution Context:**
+**Execution Context:** The user is sending a login request
 
 ### 9
 
