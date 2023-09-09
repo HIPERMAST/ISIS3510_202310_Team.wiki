@@ -372,13 +372,13 @@ I love to explore different restaurants, but due to my tight schedule, I need to
 
 ### 9
 
-**Context:** 
+**Context:** It's a sunny day, and I've decided to have a picnic with friends at a park near my university campus. We're looking forward to a fun day outdoors and want to order some food for our picnic.
 
-**User Action:**
+**User Action:** I open the app and search for restaurants that offer picnic-friendly menu options. I'm specifically interested in restaurants that provide takeaway or delivery services to the park.
 
-**System Response:**
+**System Response:** The app presents me with a list of nearby restaurants known for their picnic-friendly menu choices. I can see details about each restaurant, such as the types of food they offer, prices, and whether they provide takeaway or delivery options. This makes it easy for me to select the perfect food options for our picnic, ensuring a delightful outdoor dining experience with my friends.
 
-**Execution Context:**
+**Execution Context:** The user is sending requests to search for specific restaurants that cater to a picnic outing with friends near the university campus.
 
 ### 10
 
