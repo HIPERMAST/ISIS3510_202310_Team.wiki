@@ -346,7 +346,7 @@ I love to explore different restaurants, but due to my tight schedule, I need to
 
 **System Response:** Upon detecting my location using GPS, the app displayed a list of nearby restaurants, each featuring a thumbnail image, average rating, and distance from me. I explored this list and spotted a "Budget-Friendly" filter, which piqued my interest. I selected the filter, and the app promptly refined the list to show only budget-friendly dining options. Among these, I chose "El Corral." The app then provided comprehensive details about "El Corral," including its menu, prices, operating hours, and user reviews. 
 
-**Execution Context:** I am using the app to quickly find budget-friendly dining options near her university campus. The app responds by not only displaying nearby restaurants but also allowing her to filter the results based on her budget preference. It provides comprehensive details about each restaurant, enabling her to make an informed choice. 
+**Execution Context:** I am sending requests to search for specific restaurants in the app base on my budget and the proximity from me.
 
 ### 8
 
