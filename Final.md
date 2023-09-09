@@ -535,27 +535,27 @@ I love to explore different restaurants, but due to my tight schedule, I need to
 
 ### 11
 
-**Scenario Name:**
+**Scenario Name:** User Profile Deletion
 
-**Quality Attributes:**
+**Quality Attributes:** Data Privacy, Usability
 
-**App Status and Context:**
+**App Status and Context:** The user has decided to delete their account and all associated data from the restaurant-finding app.
 
-**Changes in the Context:**
+**Changes in the Context:** The user initiates the account deletion process within the app settings.
 
-**System Reaction:**
+**System Reaction:** Upon receiving the account deletion request, the app verifies the user's identity through authentication to ensure data privacy and security. Once confirmed, the system permanently deletes all user data, including personal information, search history, and preferences. A confirmation message is displayed to the user, and they are logged out of the app.
 
 ### 12
 
-**Scenario Name:**
+**Scenario Name:** Multilingual Support
 
-**Quality Attributes:**
+**Quality Attributes:** Internationalization, User Experience
 
-**App Status and Context:**
+**App Status and Context:** The user is an international student who prefers using the app in their native language, which is not the default language of the app.
 
-**Changes in the Context:**
+**Changes in the Context:** The user accesses the app settings and selects their preferred language from a list of available languages.
 
-**System Reaction:**
+**System Reaction:** The app seamlessly switches its interface and content to the user's selected language, providing a localized experience. All menus, restaurant names, food descriptions, and user-generated content are displayed in the chosen language.
 
 
 # Ethics Component
