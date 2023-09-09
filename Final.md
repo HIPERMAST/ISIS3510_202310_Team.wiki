@@ -263,6 +263,12 @@ We make corrections in all the sections of the column Personas+Features.
 
 - **Why this type:** We, as a business, can make profit from selling this data to restaurant managers so that they can make decisions about what special offers to sell.
 
+#### What are the peak dining hours and preferred cuisine choices of university students in our app during the last semester?
+
+- **Importance for the App:** This data is valuable for third-party companies, such as restaurants and food delivery services, as it allows them to optimize their staffing and menu offerings to cater to the preferences and busy hours of university students.
+
+- **Why this type:** Our business can monetize this data by offering insights and trends to local restaurants, helping them make informed decisions on operating hours and menu diversity to attract and serve more students effectively.
+
 ### Type 5
 
 #### Among the most popular features that are available in the last version of the app, which is the one that causes the bigger amount of crashes?
