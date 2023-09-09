@@ -161,9 +161,10 @@ We make corrections in all the sections of the column Personas+Features.
 ![Personna2Improved](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/49533662/fec2a6a5-f37c-467b-8f77-b15d4f6d59b7)
 
 ### 3. Vanessa Albán
-![Persona Gastronomic Offer](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/69613310/f78c37eb-ca50-4d1b-882c-4b2ba73fee04)
+![Persona Gastronomic Offer drawio](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/78066378/a79b17d3-c34d-422e-a077-a06d0597956a)
 
 ### Analytics Persona
+
 ![Persona](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/60121052/51e30669-c662-4ef2-bcdb-aa960ad14595)
 
 # 5. Empathy Maps
