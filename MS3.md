@@ -6,6 +6,7 @@ So, this week we got back together and started thinking about how we could tackl
 
 <img width="308" alt="image" src="https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/69613310/b72da0e1-4520-41a4-88e1-f80646f97636">
 
+In our brainstorming sessions, we employ a collaborative approach using the "Yes and..." divergent process. This technique encourages team members to build upon each other's ideas, enhancing and enriching the proposed solutions. It operates on the principle of one member suggesting an idea, while others contribute by expanding on it, incorporating additional features and characteristics. This iterative process enables us to effectively achieve our brainstorming objectives.
 
 ## 2. Problem description and the decision.
 
