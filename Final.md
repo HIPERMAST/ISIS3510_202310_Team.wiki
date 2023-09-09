@@ -382,13 +382,13 @@ I love to explore different restaurants, but due to my tight schedule, I need to
 
 ### 10
 
-**Context:** 
+**Context:** I'm a newcomer at the university and I have made some friends during the first semesters of my undergraduate program. I have asked for some food recommendations near campus so I can eat healthier and continue with a balanced diet on my daily basis asa student, however, my friends do not know many restaurants in the area so they cannot give me a recommendation or a small review for a place that matches my needs. 
 
-**User Action:**
+**User Action:** I hear about a new app that shows the gastronomic offer near campus and I install it in my phone. I open it and I want to look up for vegan options that are close to my current location.
 
-**System Response:**
+**System Response:** The app lists many nearby food places that match the criteria that I specified. I can see the whole information of each one of the restaurants, mainly the menu and the prices of each dish.
 
-**Execution Context:**
+**Execution Context:** The user sends a series of requests to search for specific vegan and health restaurants near the university.
 
 ### 11
 
