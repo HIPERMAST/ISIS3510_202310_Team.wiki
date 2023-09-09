@@ -148,6 +148,7 @@ If the restaurant want to add a on app sales functionality (for example a pick &
 # 3. Context Canvas
 
 ![ContextCanvas2](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/69613310/c5b1912e-8d15-41c5-ad4d-3c2acecb612a)
+We make corrections in all the sections of the column Personas+Features.
 
 # 4. Personas Definition
 
