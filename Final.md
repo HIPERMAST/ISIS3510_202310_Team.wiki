@@ -487,15 +487,15 @@ I love to explore different restaurants, but due to my tight schedule, I need to
 
 ### 8
 
-**Scenario Name:**
+**Scenario Name:** Voice Assistance for Blind Users
 
-**Quality Attributes:**
+**Quality Attributes:** Accessibility
 
-**App Status and Context:**
+**App Status and Context:** The user is visually impaired and relies on a screen reader or voice assistant software to interact with their smartphone.
 
-**Changes in the Context:**
+**Changes in the Context:** The user launches the restaurant-finding app to search for nearby dining options using voice commands.
 
-**System Reaction:**
+**System Reaction:** The app provides auditory feedback and responds to voice commands, allowing visually impaired users to effortlessly search for restaurants, access menus, read reviews, and place orders using natural language. The user receives clear and detailed vocal descriptions of restaurant options, ensuring an inclusive and user-friendly experience for all.
 
 ### 9
 
