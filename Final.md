@@ -653,4 +653,7 @@ I love to explore different restaurants, but due to my tight schedule, I need to
 # Amends of MS's
 
 **MS2:** All documents and interviews in preview mode.
-**MS4:** Amend Analytic Persona
+
+**MS3:** More Description in the brainstorming process.
+
+**MS4:** Amend Analytic Persona.
