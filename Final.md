@@ -392,13 +392,13 @@ I love to explore different restaurants, but due to my tight schedule, I need to
 
 ### 11
 
-**Context:** 
+**Context:** I'm a master's degree student and I usually struggle when I want to look up for a good place to eat in my lunch break. Since I want to study for exams, sometimes in the semester I need to eat in a very short time period because of my midterms schedule. I haven't found a fast method to locate restaurants near the university in which the food is ready in a couple of minutes.
 
-**User Action:**
+**User Action:** I open the new gastronomic offer app that I recently discovered and search for the food criteria I'm interested in.
 
-**System Response:**
+**System Response:** The app shows a list of nearby restaurants that offer healthy food in which the waiting time doesn't represent a significant delay of my daily activities in college.
 
-**Execution Context:**
+**Execution Context:** The user sends a single request to see which restaurants are the closest ones based in his real-time location.
 
 ### 12
 
