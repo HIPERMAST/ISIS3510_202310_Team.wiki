@@ -295,18 +295,18 @@ We make corrections in all the sections of the column Personas+Features.
 
 **System Response:** The app shows me the restaurants that are near my location. Each restaurant includes the offer, prices, and location. Filter by price of the offer.
 
-**Execution Context:** The user is sending requests to search for specific restaurants in the app base on his budget.
+**Execution Context:** The user is sending requests to search for specific restaurants in the app based on his budget.
 
 ### 3
 
 **Context:** I am currently in my second semester of studies, which keeps me quite busy. My daily schedule is packed, leaving me with only a brief 30-minute lunch break. Unfortunately, I don't have the time to cook at home, and my parents don't shop for groceries very often. In another part, I was eager to try new dishes because my school's restaurant offered limited options. 
 I love to explore different restaurants, but due to my tight schedule, I need to find ones located near my university. One day, I made a new friend who introduced me to a convenient mobile application that allows me to quickly explore nearby restaurants around the university. Through the app, I discovered a convenient way to view menus from various restaurants, check their proximity to my location, and access more information.
 
-**User Action:**
+**User Action:**  I open the restaurant-finding app on my smartphone during my 30-minute lunch break, looking for a quick dining option so that I can see the menu near my university.
 
-**System Response:**
+**System Response:** The app detects my current location using GPS and presents a list of nearby restaurants with their names, ratings, and approximate distances from me. As I enter each restaurant's profile, the app displays a comprehensive menu section with a variety of dishes and their prices. I can now browse through the available food options, making it easier to decide what I'd like to order.
 
-**Execution Context:**
+**Execution Context:** The user is sending requests to search for specific restaurants in the app based on proximity from the user.
 
 ### 4
 
@@ -346,7 +346,7 @@ I love to explore different restaurants, but due to my tight schedule, I need to
 
 **System Response:** Upon detecting my location using GPS, the app displayed a list of nearby restaurants, each featuring a thumbnail image, average rating, and distance from me. I explored this list and spotted a "Budget-Friendly" filter, which piqued my interest. I selected the filter, and the app promptly refined the list to show only budget-friendly dining options. Among these, I chose "El Corral." The app then provided comprehensive details about "El Corral," including its menu, prices, operating hours, and user reviews. 
 
-**Execution Context:** The user is sending requests to search for specific restaurants in the app base on  budget and the proximity from the user.
+**Execution Context:** The user is sending requests to search for specific restaurants in the app based on  budget and the proximity from the user.
 
 ### 8
 
