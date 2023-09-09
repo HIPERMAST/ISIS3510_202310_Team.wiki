@@ -402,13 +402,13 @@ I love to explore different restaurants, but due to my tight schedule, I need to
 
 ### 12
 
-**Context:** 
+**Context:** I'm a foreign undergraduate student with more than 2 years in the university. For me is very important to study, to strive in college and having a good amount of free time in weekends so I can go out with my family or my friends. I usually don't have much time to cook on weekends because of this.
 
-**User Action:**
+**User Action:** I open the app and look up for new and interesting food near the college campus, so I can invite my friends over and lunch together.
 
-**System Response:**
+**System Response:** The app recommends me a series of interesting restaurants with good prices and tasty food to share with friends.
 
-**Execution Context:**
+**Execution Context:** The user sends a request to obtain a list of restaurants that offer new food, mainly big dishes to share with a group of people. 
 
 
 # 11. Quality Scenarios
