@@ -340,13 +340,13 @@ I love to explore different restaurants, but due to my tight schedule, I need to
 
 ### 7
 
-**Context:** I'm a busy university student of eighth semester, and I rely on the restaurant-finding app near my campus. With my packed schedule of classes and activities, I'm always on the lookout for dining options that are both convenient and affordable. Thankfully, the app caters to my needs, offering a user-friendly platform to help me discover nearby restaurants that fit my budget and schedule perfectly.
+**Context:** As an eighth-semester university student, my schedule is jam-packed with classes and activities, leaving me with little time to spare. Today, I found myself in search of a quick and budget-friendly dining option near my campus. That's when I turned to the restaurant-finding app that has become an essential part of my university life. This app serves as my go-to tool for discovering nearby restaurants that align perfectly with my tight schedule and limited budget. It's been a lifesaver in helping me find convenient and affordable dining choices amidst my busy academic routine.
 
 **User Action:** I open the app on my smartphone and select the "Nearby Restaurants" option from the main menu.
 
 **System Response:** Upon detecting my location using GPS, the app displayed a list of nearby restaurants, each featuring a thumbnail image, average rating, and distance from me. I explored this list and spotted a "Budget-Friendly" filter, which piqued my interest. I selected the filter, and the app promptly refined the list to show only budget-friendly dining options. Among these, I chose "El Corral." The app then provided comprehensive details about "El Corral," including its menu, prices, operating hours, and user reviews. 
 
-**Execution Context:**
+**Execution Context:** I am using the app to quickly find budget-friendly dining options near her university campus. The app responds by not only displaying nearby restaurants but also allowing her to filter the results based on her budget preference. It provides comprehensive details about each restaurant, enabling her to make an informed choice. 
 
 ### 8
 
