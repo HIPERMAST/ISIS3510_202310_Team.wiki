@@ -531,7 +531,7 @@ I love to explore different restaurants, but due to my tight schedule, I need to
 
 **Changes in the Context:** They all log in the app to check if the special offer it's still available in the well-known restaurant that advertised it
 
-**System Reaction:** There's a significant growth in the amount of the requests per second that the app and the back have to processs
+**System Reaction:** There's a significant growth in the amount of the requests per second that the app and the back have to process.
 
 ### 11
 
