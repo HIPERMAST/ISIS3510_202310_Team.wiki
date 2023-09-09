@@ -340,7 +340,7 @@ I love to explore different restaurants, but due to my tight schedule, I need to
 
 ### 7
 
-**Context:** I'm a busy university student, and I rely on the restaurant-finding app near my campus. With my packed schedule of classes and activities, I'm always on the lookout for dining options that are both convenient and affordable. Thankfully, the app caters to my needs, offering a user-friendly platform to help me discover nearby restaurants that fit my budget and schedule perfectly.
+**Context:** I'm a busy university student of eighth semester, and I rely on the restaurant-finding app near my campus. With my packed schedule of classes and activities, I'm always on the lookout for dining options that are both convenient and affordable. Thankfully, the app caters to my needs, offering a user-friendly platform to help me discover nearby restaurants that fit my budget and schedule perfectly.
 
 **User Action:**
 
