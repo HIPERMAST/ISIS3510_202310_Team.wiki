@@ -638,5 +638,5 @@ I love to explore different restaurants, but due to my tight schedule, I need to
 
 # Amends of MS's
 
-* MS2 -> All derivables to PDF.
-* MS4 -> Amend Analytic Persona
+**MS2:** All documents and interviews in preview mode.
+**MS4:** Amend Analytic Persona
