@@ -560,6 +560,8 @@ I love to explore different restaurants, but due to my tight schedule, I need to
 
 # Ethics Component
 
+[Video Ethics ](https://youtu.be/xB7MbHqI1AY)
+
 # Individual Contributions
 
 **Daniel Andrés Bernal Cáceres**
