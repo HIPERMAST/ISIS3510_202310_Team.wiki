@@ -523,15 +523,15 @@ I love to explore different restaurants, but due to my tight schedule, I need to
 
 ### 10
 
-**Scenario Name:**
+**Scenario Name:** Users log in for an special offer
 
-**Quality Attributes:**
+**Quality Attributes:** Availability, Scalability
 
-**App Status and Context:**
+**App Status and Context:** It's lunch time and a lot of students have heard about a food special offer near campus that has just been released
 
-**Changes in the Context:**
+**Changes in the Context:** They all log in the app to check if the special offer it's still available in the well-known restaurant that advertised it
 
-**System Reaction:**
+**System Reaction:** There's a significant growth in the amount of the requests per second that the app and the back have to processs
 
 ### 11
 
