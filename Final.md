@@ -511,15 +511,15 @@ I love to explore different restaurants, but due to my tight schedule, I need to
 
 ### 9
 
-**Scenario Name:**
+**Scenario Name:** Maintenance of the app
 
-**Quality Attributes:**
+**Quality Attributes:** Availability
 
-**App Status and Context:**
+**App Status and Context:** The user just went out of class and wants to look up for food near the university since it's time for his lunch break
 
-**Changes in the Context:**
+**Changes in the Context:** The user is trying to log in the app to look up for a food place to go and check all of the important information that he wants to know, however, the app is in maintenance at that moment
 
-**System Reaction:**
+**System Reaction:** The app displays a message to notify the user that the app is unavailable at that moment due to occasional maintenance
 
 ### 10
 
