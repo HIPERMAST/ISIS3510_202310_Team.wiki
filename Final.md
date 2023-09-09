@@ -330,13 +330,13 @@ I love to explore different restaurants, but due to my tight schedule, I need to
 
 ### 6
 
-**Context:** 
+**Context:** I'm in my first semester at university. That's why I only know a few places nearby to eat, however I want to try new places because I have been eating the same dishes during my first month. I have no diet restrictions but have preferences to eat balanced food. A friend recommended an application to navigate the university's culinary offerings, with this app I can try new places with balanced dishes and not eat in the same old restaurants
 
-**User Action:**
+**User Action:** I browse the gastronomic offer and restaurants in the app that have balanced food
 
-**System Response:**
+**System Response:** The app returns all the restaurants nearby that have balanced food
 
-**Execution Context:**
+**Execution Context:** The user is sending requests for all the restaurants that have balanced food
 
 ### 7
 
