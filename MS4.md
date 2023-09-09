@@ -16,7 +16,7 @@ Prototype solution.
 
 ## 2. Analytic Persona Profile
 
-![Persona](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/60121052/51e30669-c662-4ef2-bcdb-aa960ad14595)
+![Persona Gastronomic Offer](https://github.com/HIPERMAST/ISIS3510_202310_Team/assets/78066378/5698978a-27ec-43d7-8344-12dbf376fda9)
 
 ## 3. Problems - Alternatives - Solutions
 
