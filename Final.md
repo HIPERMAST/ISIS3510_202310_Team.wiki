@@ -324,21 +324,21 @@ I love to explore different restaurants, but due to my tight schedule, I need to
 
 **Context:** Vanessa, a 20-year-old visual arts student in her 7th semester at Andes University. She resides in Bogotá, Colombia, and is currently in a loving relationship. Vanessa's hectic student life leaves her with little time and energy for cooking, making her prefer dining out. However, being conscious of her budget and devoted to a vegan lifestyle, she's always on the lookout for nearby restaurants that offer affordable vegan options near her university. She recently discovered a mobile application that caters to her specific needs. This app allows her to effortlessly search for restaurants near Andes University that not only offer delicious vegan menus but also come with budget-friendly options.
 
-**User Action:**
+**User Action:** I open the application hoping to find vegan restaurants near Andes University that offer affordable meats.
 
-**System Response:**
+**System Response:** The app instantly utilizes GPS to pinpoint my current location near Andes University in Bogotá, Colombia. It then generates a list of nearby restaurants that match my preferences.
 
-**Execution Context:**
+**Execution Context:** Vanessa effortlessly locate vegan restaurants near Andes University that not only align with her dietary preferences but also fit her student budget.
 
 ### 5
 
-**Context:**  Carlos, a 32-year-old fitness enthusiast who works as a software engineer in Bogotá. Carlos is committed to maintaining a healthy lifestyle, which includes regular exercise and a balanced diet. He's also a tech-savvy individual who values efficiency and convenience in managing his fitness and nutrition. Carlos recently discovered an exciting app that allows him to search for food items specifically tailored to his dietary preferences and fitness goals. With this new capability, Carlos can easily find foods that match his nutritional requirements, making it even more convenient for him to stay on track with his health-conscious lifestyle.
+**Context:**  Carlos, a 24-year-old fitness enthusiast who works as a software engineer in Bogotá. Carlos is committed to maintaining a healthy lifestyle, which includes regular exercise and a balanced diet. He's also a tech-savvy individual who values efficiency and convenience in managing his fitness and nutrition. Carlos recently discovered an exciting app that allows him to search for food items specifically tailored to his dietary preferences and fitness goals. With this new capability, Carlos can easily find foods that match his nutritional requirements, making it even more convenient for him to stay on track with his health-conscious lifestyle.
 
-**User Action:** 
+**User Action:** Carlos enthusiastically opens the fitness and nutrition app on his smartphone, eager to explore its features. He aims to efficiently search for food items that align with his dietary preferences and fitness objectives.
 
-**System Response:**
+**System Response:** The app swiftly generates a list of food items that match Carlos's criteria. Each food item is accompanied by comprehensive nutritional information, including calories, protein, carbohydrates, fats, vitamins, and minerals.
 
-**Execution Context:**
+**Execution Context:** His recent discovery of this app empowers him to effortlessly search for foods that cater to his dietary preferences and fitness objectives, contributing to his overall well-being and convenience.
 
 ### 6
 
